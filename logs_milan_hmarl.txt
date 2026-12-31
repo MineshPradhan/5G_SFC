@@ -1,0 +1,198 @@
+Tuned rule (Persistence): k = [2.25, 1.75, 0.25], u = [1.0, 0.8, 0.85], meta = 4
+Tuned rule (SAGATx): k = [-0.25, 2.75, 0.5], u = [0.9, 0.9, 1.0], meta = 4
+HMARL + SAGATx:   seed 3 update  20: cost saved vs rule -0.4311
+HMARL + SAGATx:   seed 0 update  20: cost saved vs rule -0.4359
+HMARL + SAGATx:   seed 1 update  20: cost saved vs rule -0.4311
+HMARL + SAGATx:   seed 2 update  20: cost saved vs rule -0.4225
+HMARL + SAGATx:   seed 4 update  20: cost saved vs rule -0.4285
+HMARL + Persistence:   seed 0 update  20: cost saved vs rule -0.3011
+HMARL + Persistence:   seed 1 update  20: cost saved vs rule -0.3011
+HMARL + Persistence:   seed 2 update  20: cost saved vs rule -0.3022
+HMARL + SAGATx:   seed 3 update  40: cost saved vs rule -0.0466
+HMARL + SAGATx:   seed 0 update  40: cost saved vs rule -0.0584
+HMARL + SAGATx:   seed 1 update  40: cost saved vs rule -0.0451
+HMARL + SAGATx:   seed 2 update  40: cost saved vs rule -0.0460
+HMARL + SAGATx:   seed 4 update  40: cost saved vs rule -0.0589
+HMARL + Persistence:   seed 1 update  40: cost saved vs rule -0.0257
+HMARL + Persistence:   seed 2 update  40: cost saved vs rule -0.0189
+HMARL + Persistence:   seed 0 update  40: cost saved vs rule -0.0257
+HMARL + SAGATx:   seed 3 update  60: cost saved vs rule -0.0514
+HMARL + SAGATx:   seed 0 update  60: cost saved vs rule -0.0590
+HMARL + SAGATx:   seed 1 update  60: cost saved vs rule -0.0426
+HMARL + SAGATx:   seed 2 update  60: cost saved vs rule -0.0618
+HMARL + SAGATx:   seed 4 update  60: cost saved vs rule -0.0543
+HMARL + Persistence:   seed 1 update  60: cost saved vs rule -0.0178
+HMARL + Persistence:   seed 2 update  60: cost saved vs rule -0.0061
+HMARL + Persistence:   seed 0 update  60: cost saved vs rule -0.0121
+HMARL + SAGATx:   seed 3 update  80: cost saved vs rule -0.0563
+HMARL + SAGATx:   seed 0 update  80: cost saved vs rule -0.0545
+HMARL + SAGATx:   seed 1 update  80: cost saved vs rule -0.0442
+HMARL + SAGATx:   seed 2 update  80: cost saved vs rule -0.0620
+HMARL + SAGATx:   seed 4 update  80: cost saved vs rule -0.0572
+HMARL + Persistence:   seed 1 update  80: cost saved vs rule -0.0162
+HMARL + Persistence:   seed 2 update  80: cost saved vs rule -0.0053
+HMARL + Persistence:   seed 0 update  80: cost saved vs rule -0.0167
+HMARL + SAGATx:   seed 0 update 100: cost saved vs rule -0.0484
+HMARL + SAGATx:   seed 3 update 100: cost saved vs rule -0.0545
+HMARL + SAGATx:   seed 1 update 100: cost saved vs rule -0.0493
+HMARL + SAGATx:   seed 2 update 100: cost saved vs rule -0.0492
+HMARL + SAGATx:   seed 4 update 100: cost saved vs rule -0.0440
+HMARL + Persistence:   seed 1 update 100: cost saved vs rule -0.0132
+HMARL + Persistence:   seed 2 update 100: cost saved vs rule -0.0044
+HMARL + Persistence:   seed 0 update 100: cost saved vs rule -0.0029
+HMARL + SAGATx:   seed 0 update 120: cost saved vs rule -0.0458
+HMARL + SAGATx:   seed 3 update 120: cost saved vs rule -0.0500
+HMARL + SAGATx:   seed 1 update 120: cost saved vs rule -0.0424
+HMARL + SAGATx:   seed 2 update 120: cost saved vs rule -0.0502
+HMARL + SAGATx:   seed 4 update 120: cost saved vs rule -0.0455
+HMARL + Persistence:   seed 1 update 120: cost saved vs rule -0.0134
+HMARL + Persistence:   seed 2 update 120: cost saved vs rule -0.0105
+HMARL + Persistence:   seed 0 update 120: cost saved vs rule -0.0086
+HMARL + SAGATx:   seed 0 update 140: cost saved vs rule -0.0440
+HMARL + SAGATx:   seed 3 update 140: cost saved vs rule -0.0397
+HMARL + SAGATx:   seed 1 update 140: cost saved vs rule -0.0406
+HMARL + SAGATx:   seed 2 update 140: cost saved vs rule -0.0478
+HMARL + SAGATx:   seed 4 update 140: cost saved vs rule -0.0355
+HMARL + Persistence:   seed 1 update 140: cost saved vs rule -0.0061
+HMARL + Persistence:   seed 2 update 140: cost saved vs rule -0.0038
+HMARL + Persistence:   seed 0 update 140: cost saved vs rule -0.0095
+HMARL + SAGATx:   seed 3 update 160: cost saved vs rule -0.0474
+HMARL + SAGATx:   seed 0 update 160: cost saved vs rule -0.0459
+HMARL + SAGATx:   seed 1 update 160: cost saved vs rule -0.0404
+HMARL + SAGATx:   seed 2 update 160: cost saved vs rule -0.0597
+HMARL + SAGATx:   seed 4 update 160: cost saved vs rule -0.0408
+HMARL + Persistence:   seed 1 update 160: cost saved vs rule -0.0075
+HMARL + Persistence:   seed 2 update 160: cost saved vs rule -0.0082
+HMARL + Persistence:   seed 0 update 160: cost saved vs rule -0.0129
+HMARL + SAGATx:   seed 0 update 180: cost saved vs rule -0.0444
+HMARL + SAGATx:   seed 3 update 180: cost saved vs rule -0.0345
+HMARL + SAGATx:   seed 1 update 180: cost saved vs rule -0.0320
+HMARL + SAGATx:   seed 2 update 180: cost saved vs rule -0.0414
+HMARL + SAGATx:   seed 4 update 180: cost saved vs rule -0.0409
+HMARL + Persistence:   seed 1 update 180: cost saved vs rule -0.0046
+HMARL + Persistence:   seed 2 update 180: cost saved vs rule -0.0021
+HMARL + Persistence:   seed 0 update 180: cost saved vs rule -0.0053
+HMARL + SAGATx:   seed 0 update 200: cost saved vs rule -0.0426
+HMARL + SAGATx:   seed 3 update 200: cost saved vs rule -0.0421
+HMARL + SAGATx:   seed 1 update 200: cost saved vs rule -0.0361
+HMARL + SAGATx:   seed 2 update 200: cost saved vs rule -0.0470
+HMARL + SAGATx:   seed 4 update 200: cost saved vs rule -0.0375
+HMARL + Persistence:   seed 1 update 200: cost saved vs rule -0.0085
+HMARL + Persistence:   seed 2 update 200: cost saved vs rule -0.0068
+HMARL + Persistence:   seed 0 update 200: cost saved vs rule -0.0027
+HMARL + SAGATx:   seed 0 update 220: cost saved vs rule -0.0376
+HMARL + SAGATx:   seed 3 update 220: cost saved vs rule -0.0345
+HMARL + SAGATx:   seed 1 update 220: cost saved vs rule -0.0354
+HMARL + SAGATx:   seed 2 update 220: cost saved vs rule -0.0427
+HMARL + SAGATx:   seed 4 update 220: cost saved vs rule -0.0354
+HMARL + Persistence:   seed 1 update 220: cost saved vs rule -0.0052
+HMARL + Persistence:   seed 2 update 220: cost saved vs rule -0.0011
+HMARL + Persistence:   seed 0 update 220: cost saved vs rule -0.0020
+HMARL + SAGATx:   seed 0 update 240: cost saved vs rule -0.0426
+HMARL + SAGATx:   seed 3 update 240: cost saved vs rule -0.0391
+HMARL + SAGATx:   seed 1 update 240: cost saved vs rule -0.0410
+HMARL + SAGATx:   seed 4 update 240: cost saved vs rule -0.0385
+HMARL + SAGATx:   seed 2 update 240: cost saved vs rule -0.0465
+[done] HMARL + SAGATx seed 0 (245s)
+[done] HMARL + SAGATx seed 3 (246s)
+[done] HMARL + SAGATx seed 1 (247s)
+[done] HMARL + SAGATx seed 4 (250s)
+[done] HMARL + SAGATx seed 2 (250s)
+HMARL + Persistence:   seed 1 update 240: cost saved vs rule -0.0084
+HMARL + Persistence:   seed 2 update 240: cost saved vs rule -0.0066
+HMARL + Persistence:   seed 0 update 240: cost saved vs rule -0.0038
+[done] HMARL + Persistence seed 1 (261s)
+[done] HMARL + Persistence seed 2 (263s)
+[done] HMARL + Persistence seed 0 (265s)
+Flat RL + SAGATx:   seed 0 update  20: cost saved vs rule -0.4027
+Flat RL + SAGATx:   seed 1 update  20: cost saved vs rule -0.3985
+Flat RL + SAGATx:   seed 2 update  20: cost saved vs rule -0.3995
+HMARL + Persistence:   seed 3 update  20: cost saved vs rule -0.3093
+HMARL + Persistence:   seed 4 update  20: cost saved vs rule -0.2976
+Flat RL + SAGATx:   seed 3 update  20: cost saved vs rule -0.4009
+Flat RL + SAGATx:   seed 0 update  40: cost saved vs rule -0.0609
+Flat RL + SAGATx:   seed 4 update  20: cost saved vs rule -0.3983
+Flat RL + SAGATx:   seed 1 update  40: cost saved vs rule -0.0631
+Flat RL + SAGATx:   seed 2 update  40: cost saved vs rule -0.0552
+HMARL + Persistence:   seed 3 update  40: cost saved vs rule -0.0260
+HMARL + Persistence:   seed 4 update  40: cost saved vs rule -0.0345
+Flat RL + SAGATx:   seed 3 update  40: cost saved vs rule -0.0501
+Flat RL + SAGATx:   seed 0 update  60: cost saved vs rule -0.0574
+Flat RL + SAGATx:   seed 4 update  40: cost saved vs rule -0.0496
+Flat RL + SAGATx:   seed 1 update  60: cost saved vs rule -0.0492
+Flat RL + SAGATx:   seed 2 update  60: cost saved vs rule -0.0709
+HMARL + Persistence:   seed 3 update  60: cost saved vs rule -0.0106
+Flat RL + SAGATx:   seed 3 update  60: cost saved vs rule -0.0517
+HMARL + Persistence:   seed 4 update  60: cost saved vs rule -0.0192
+Flat RL + SAGATx:   seed 0 update  80: cost saved vs rule -0.0518
+Flat RL + SAGATx:   seed 4 update  60: cost saved vs rule -0.0533
+Flat RL + SAGATx:   seed 1 update  80: cost saved vs rule -0.0503
+Flat RL + SAGATx:   seed 2 update  80: cost saved vs rule -0.0595
+Flat RL + SAGATx:   seed 3 update  80: cost saved vs rule -0.0578
+Flat RL + SAGATx:   seed 0 update 100: cost saved vs rule -0.0520
+Flat RL + SAGATx:   seed 4 update  80: cost saved vs rule -0.0575
+HMARL + Persistence:   seed 3 update  80: cost saved vs rule -0.0130
+Flat RL + SAGATx:   seed 2 update 100: cost saved vs rule -0.0538
+Flat RL + SAGATx:   seed 1 update 100: cost saved vs rule -0.0553
+HMARL + Persistence:   seed 4 update  80: cost saved vs rule -0.0184
+Flat RL + SAGATx:   seed 3 update 100: cost saved vs rule -0.0492
+Flat RL + SAGATx:   seed 0 update 120: cost saved vs rule -0.0543
+Flat RL + SAGATx:   seed 4 update 100: cost saved vs rule -0.0439
+Flat RL + SAGATx:   seed 2 update 120: cost saved vs rule -0.0489
+Flat RL + SAGATx:   seed 1 update 120: cost saved vs rule -0.0487
+HMARL + Persistence:   seed 3 update 100: cost saved vs rule -0.0141
+HMARL + Persistence:   seed 4 update 100: cost saved vs rule -0.0099
+Flat RL + SAGATx:   seed 3 update 120: cost saved vs rule -0.0456
+Flat RL + SAGATx:   seed 0 update 140: cost saved vs rule -0.0468
+Flat RL + SAGATx:   seed 4 update 120: cost saved vs rule -0.0538
+Flat RL + SAGATx:   seed 2 update 140: cost saved vs rule -0.0415
+Flat RL + SAGATx:   seed 1 update 140: cost saved vs rule -0.0391
+Flat RL + SAGATx:   seed 3 update 140: cost saved vs rule -0.0345
+HMARL + Persistence:   seed 3 update 120: cost saved vs rule -0.0110
+HMARL + Persistence:   seed 4 update 120: cost saved vs rule -0.0167
+Flat RL + SAGATx:   seed 0 update 160: cost saved vs rule -0.0417
+Flat RL + SAGATx:   seed 4 update 140: cost saved vs rule -0.0498
+Flat RL + SAGATx:   seed 2 update 160: cost saved vs rule -0.0521
+Flat RL + SAGATx:   seed 1 update 160: cost saved vs rule -0.0412
+Flat RL + SAGATx:   seed 3 update 160: cost saved vs rule -0.0431
+Flat RL + SAGATx:   seed 4 update 160: cost saved vs rule -0.0475
+Flat RL + SAGATx:   seed 0 update 180: cost saved vs rule -0.0385
+Flat RL + SAGATx:   seed 2 update 180: cost saved vs rule -0.0405
+HMARL + Persistence:   seed 3 update 140: cost saved vs rule -0.0029
+HMARL + Persistence:   seed 4 update 140: cost saved vs rule -0.0171
+Flat RL + SAGATx:   seed 1 update 180: cost saved vs rule -0.0373
+Flat RL + SAGATx:   seed 3 update 180: cost saved vs rule -0.0334
+Flat RL + SAGATx:   seed 4 update 180: cost saved vs rule -0.0446
+Flat RL + SAGATx:   seed 0 update 200: cost saved vs rule -0.0397
+Flat RL + SAGATx:   seed 2 update 200: cost saved vs rule -0.0441
+Flat RL + SAGATx:   seed 1 update 200: cost saved vs rule -0.0391
+HMARL + Persistence:   seed 3 update 160: cost saved vs rule -0.0116
+HMARL + Persistence:   seed 4 update 160: cost saved vs rule -0.0115
+Flat RL + SAGATx:   seed 3 update 200: cost saved vs rule -0.0399
+Flat RL + SAGATx:   seed 4 update 200: cost saved vs rule -0.0408
+Flat RL + SAGATx:   seed 0 update 220: cost saved vs rule -0.0386
+Flat RL + SAGATx:   seed 2 update 220: cost saved vs rule -0.0407
+Flat RL + SAGATx:   seed 1 update 220: cost saved vs rule -0.0402
+Flat RL + SAGATx:   seed 3 update 220: cost saved vs rule -0.0307
+Flat RL + SAGATx:   seed 4 update 220: cost saved vs rule -0.0396
+HMARL + Persistence:   seed 3 update 180: cost saved vs rule -0.0024
+HMARL + Persistence:   seed 4 update 180: cost saved vs rule -0.0120
+Flat RL + SAGATx:   seed 0 update 240: cost saved vs rule -0.0407
+Flat RL + SAGATx:   seed 2 update 240: cost saved vs rule -0.0438
+Flat RL + SAGATx:   seed 1 update 240: cost saved vs rule -0.0390
+[done] Flat RL + SAGATx seed 0 (183s)
+[done] Flat RL + SAGATx seed 2 (184s)
+Flat RL + SAGATx:   seed 3 update 240: cost saved vs rule -0.0342
+Flat RL + SAGATx:   seed 4 update 240: cost saved vs rule -0.0408
+[done] Flat RL + SAGATx seed 1 (186s)
+HMARL + Persistence:   seed 4 update 200: cost saved vs rule -0.0092
+HMARL + Persistence:   seed 3 update 200: cost saved vs rule -0.0061
+[done] Flat RL + SAGATx seed 3 (180s)
+[done] Flat RL + SAGATx seed 4 (179s)
+HMARL + Persistence:   seed 4 update 220: cost saved vs rule -0.0099
+HMARL + Persistence:   seed 3 update 220: cost saved vs rule -0.0016
+HMARL + Persistence:   seed 4 update 240: cost saved vs rule -0.0069
+HMARL + Persistence:   seed 3 update 240: cost saved vs rule -0.0051
+[done] HMARL + Persistence seed 4 (237s)
+[done] HMARL + Persistence seed 3 (239s)
+All agents trained in 10.7 min

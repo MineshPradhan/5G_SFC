@@ -1,0 +1,22 @@
+=== trentino hmarl done 11:05
+=== trentino evaluate done 11:14
+=== trentino sensitivity done 11:31
+=== trentino packing done 11:36
+=== milan hmarl done 11:46
+=== milan evaluate done 11:55
+=== milan sensitivity done 12:21
+=== milan packing done 12:26
+=== window r25c25 done 12:31
+=== window r25c45 done 12:36
+=== window r25c65 done 12:40
+=== window r45c25 done 12:44
+=== window r45c65 done 12:48
+=== window r65c25 done 12:53
+=== window r65c45 done 12:58
+--- resumed 13:02 with 5 workers
+=== window r65c65 done 13:06
+=== windows aggregated 13:07
+=== synth hmarl done 13:22
+=== synth evaluate done 13:49
+=== synth sensitivity done 14:49
+=== synth packing done 15:01

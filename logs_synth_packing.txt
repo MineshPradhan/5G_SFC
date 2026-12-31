@@ -1,0 +1,21 @@
+  done: Oracle
+  done: SAGATx
+  done: Linear AR
+  done: Persistence
+| Rule | Placement | Cost | Servers on | vs reactive rule (95% CI) | vs reactive, same version | vs SAGATx rule | vs HMARL + SAGATx |
+|:--|:--|--:|--:|--:|--:|--:|--:|
+| Reactive – Rule | always pack | 1.084 | 4.47 | +0.0% (+0.0, +0.0) | +0.0% (+0.0, +0.0) | +5.7% (+4.3, +7.2) | +5.9% (+4.5, +7.4) |
+| Reactive – Re-checked rule | always pack | 1.084 | 4.47 | +0.0% (+0.0, +0.0) | +0.0% (+0.0, +0.0) | +5.7% (+4.3, +7.1) | +5.9% (+4.5, +7.4) |
+| Reactive – Packing rule | always pack | 1.084 | 4.47 | +0.0% (+0.0, +0.0) | +0.0% (+0.0, +0.0) | +5.7% (+4.3, +7.2) | +5.9% (+4.5, +7.4) |
+| Linear AR – Rule | always pack | 1.082 | 4.48 | -0.2% (-1.0, +0.5) | -0.2% (-1.0, +0.5) | +5.5% (+4.1, +6.9) | +5.7% (+4.1, +7.3) |
+| Linear AR – Re-checked rule | always pack | 1.082 | 4.48 | -0.2% (-1.0, +0.5) | -0.2% (-1.0, +0.5) | +5.5% (+4.1, +6.9) | +5.7% (+4.1, +7.3) |
+| Linear AR – Packing rule | always pack | 1.082 | 4.48 | -0.2% (-1.0, +0.5) | -0.2% (-1.0, +0.5) | +5.5% (+4.1, +6.9) | +5.7% (+4.1, +7.3) |
+| SAGATx – Rule | always pack | 1.027 | 4.42 | -5.4% (-6.7, -4.2) | -5.4% (-6.7, -4.1) | +0.0% (+0.0, +0.0) | +0.2% (-0.3, +0.7) |
+| SAGATx – Re-checked rule | always pack | 1.027 | 4.42 | -5.4% (-6.7, -4.1) | -5.4% (-6.7, -4.1) | +0.0% (+0.0, +0.0) | +0.2% (-0.3, +0.7) |
+| SAGATx – Packing rule | pack below 70% load | 1.020 | 4.58 | -6.1% (-7.6, -4.7) | -6.1% (-7.7, -4.6) | -0.7% (-1.7, +0.2) | -0.5% (-1.1, -0.0) |
+| Oracle – Rule | always pack | 0.981 | 4.37 | -9.7% (-10.8, -8.6) | -9.7% (-10.8, -8.6) | -4.6% (-5.4, -3.7) | -4.4% (-5.1, -3.7) |
+| Oracle – Re-checked rule | always pack | 0.981 | 4.37 | -9.7% (-10.8, -8.6) | -9.7% (-10.9, -8.6) | -4.6% (-5.4, -3.7) | -4.4% (-5.1, -3.7) |
+| Oracle – Packing rule | pack below 70% load | 0.987 | 4.60 | -9.1% (-10.2, -8.0) | -9.1% (-10.2, -8.0) | -3.9% (-4.8, -3.0) | -3.7% (-4.5, -2.9) |
+
+HMARL + SAGATx (from metrics.json): cost 1.025, servers on 4.45, vs reactive rule -5.6% (-6.9, -4.3).
+[OK] C:\Users\Minesh\Downloads\5g_sfc_orchestration_milan\5g_sfc_orchestration\results\packing.md (719s)

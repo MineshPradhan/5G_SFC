@@ -1,0 +1,818 @@
+[OK] split edges (bins): [0, 4752, 5760, 6912, 8928] -> data/processed/trentino_dataset.npz
+Training on cuda (NVIDIA GeForce RTX 3050 6GB Laptop GPU), 4 at a time
+GRU                      seed 0 ep  1 train 0.0485 val -0.2084 mae 0.2725 (6s)
+GRU                      seed 0 ep  2 train -0.5319 val -0.5647 mae 0.2681 (5s)
+GRU                      seed 0 ep  3 train -0.6527 val -0.6628 mae 0.2594 (5s)
+GRU                      seed 0 ep  4 train -0.6923 val -0.6916 mae 0.2512 (6s)
+GRU                      seed 0 ep  5 train -0.7206 val -0.7186 mae 0.2493 (7s)
+GRU                      seed 0 ep  6 train -0.7438 val -0.7267 mae 0.2492 (7s)
+SAGATx w/o cross-slice   seed 0 ep  1 train -0.1531 val -0.5314 mae 0.2529 (37s)
+GRU                      seed 0 ep  7 train -0.7523 val -0.7344 mae 0.2484 (7s)
+SAGATx w/o graph         seed 0 ep  1 train -0.1524 val -0.5286 mae 0.2515 (49s)
+GRU                      seed 0 ep  8 train -0.7584 val -0.7453 mae 0.2479 (7s)
+SAGATx                   seed 0 ep  1 train -0.1533 val -0.5249 mae 0.2563 (53s)
+GRU                      seed 0 ep  9 train -0.7618 val -0.7484 mae 0.2474 (7s)
+GRU                      seed 0 ep 10 train -0.7667 val -0.7503 mae 0.2484 (6s)
+GRU                      seed 0 ep 11 train -0.7714 val -0.7589 mae 0.2478 (5s)
+SAGATx w/o cross-slice   seed 0 ep  2 train -0.6847 val -0.7630 mae 0.2468 (35s)
+GRU                      seed 0 ep 12 train -0.7764 val -0.7577 mae 0.2478 (5s)
+GRU                      seed 0 ep 13 train -0.7793 val -0.7611 mae 0.2472 (5s)
+GRU                      seed 0 ep 14 train -0.7807 val -0.7613 mae 0.2474 (6s)
+GRU                      seed 0 ep 15 train -0.7847 val -0.7614 mae 0.2487 (6s)
+GRU                      seed 0 ep 16 train -0.7866 val -0.7693 mae 0.2477 (6s)
+GRU                      seed 0 ep 17 train -0.7896 val -0.7616 mae 0.2479 (5s)
+SAGATx w/o graph         seed 0 ep  2 train -0.6876 val -0.7624 mae 0.2465 (55s)
+GRU                      seed 0 ep 18 train -0.7893 val -0.7645 mae 0.2475 (5s)
+SAGATx                   seed 0 ep  2 train -0.6846 val -0.7697 mae 0.2456 (60s)
+SAGATx w/o cross-slice   seed 0 ep  3 train -0.7631 val -0.7757 mae 0.2449 (42s)
+GRU                      seed 0 ep 19 train -0.7922 val -0.7595 mae 0.2466 (5s)
+GRU                      seed 0 ep 20 train -0.7941 val -0.7701 mae 0.2473 (6s)
+GRU                      seed 0 ep 21 train -0.7958 val -0.7699 mae 0.2469 (6s)
+GRU                      seed 0 ep 22 train -0.7965 val -0.7736 mae 0.2468 (6s)
+GRU                      seed 0 ep 23 train -0.7988 val -0.7759 mae 0.2473 (6s)
+GRU                      seed 0 ep 24 train -0.7982 val -0.7750 mae 0.2473 (6s)
+GRU                      seed 0 ep 25 train -0.7987 val -0.7752 mae 0.2471 (6s)
+GRU                      seed 0 ep 26 train -0.8002 val -0.7773 mae 0.2467 (6s)
+SAGATx w/o cross-slice   seed 0 ep  4 train -0.7837 val -0.7880 mae 0.2449 (41s)
+GRU                      seed 0 ep 27 train -0.8008 val -0.7768 mae 0.2469 (6s)
+SAGATx w/o graph         seed 0 ep  3 train -0.7697 val -0.7786 mae 0.2449 (57s)
+GRU                      seed 0 ep 28 train -0.8034 val -0.7771 mae 0.2469 (5s)
+GRU                      seed 0 ep 29 train -0.8014 val -0.7768 mae 0.2469 (6s)
+SAGATx                   seed 0 ep  3 train -0.7656 val -0.7716 mae 0.2443 (61s)
+GRU                      seed 0 ep 30 train -0.8014 val -0.7768 mae 0.2468 (5s)
+[done] GRU seed 0 (182s)
+STGCN                    seed 0 ep  1 train -0.1437 val -0.5017 mae 0.2685 (8s)
+STGCN                    seed 0 ep  2 train -0.6703 val -0.6879 mae 0.2691 (8s)
+SAGATx w/o cross-slice   seed 0 ep  5 train -0.7928 val -0.7788 mae 0.2454 (42s)
+STGCN                    seed 0 ep  3 train -0.7077 val -0.7031 mae 0.2654 (8s)
+STGCN                    seed 0 ep  4 train -0.7264 val -0.7202 mae 0.2628 (8s)
+STGCN                    seed 0 ep  5 train -0.7418 val -0.7084 mae 0.2558 (8s)
+SAGATx w/o graph         seed 0 ep  4 train -0.7890 val -0.7905 mae 0.2438 (61s)
+STGCN                    seed 0 ep  6 train -0.7596 val -0.7415 mae 0.2539 (8s)
+STGCN                    seed 0 ep  7 train -0.7739 val -0.7378 mae 0.2610 (8s)
+SAGATx                   seed 0 ep  4 train -0.7857 val -0.7973 mae 0.2447 (66s)
+SAGATx w/o cross-slice   seed 0 ep  6 train -0.8001 val -0.8008 mae 0.2450 (45s)
+STGCN                    seed 0 ep  8 train -0.7811 val -0.7860 mae 0.2512 (8s)
+STGCN                    seed 0 ep  9 train -0.7884 val -0.7684 mae 0.2519 (8s)
+STGCN                    seed 0 ep 10 train -0.8047 val -0.7848 mae 0.2510 (8s)
+STGCN                    seed 0 ep 11 train -0.8139 val -0.7844 mae 0.2500 (8s)
+STGCN                    seed 0 ep 12 train -0.8194 val -0.7875 mae 0.2505 (8s)
+SAGATx w/o graph         seed 0 ep  5 train -0.8000 val -0.7867 mae 0.2445 (63s)
+STGCN                    seed 0 ep 13 train -0.8299 val -0.7901 mae 0.2500 (8s)
+SAGATx w/o cross-slice   seed 0 ep  7 train -0.8076 val -0.8012 mae 0.2447 (45s)
+STGCN                    seed 0 ep 14 train -0.8371 val -0.7850 mae 0.2479 (8s)
+STGCN                    seed 0 ep 15 train -0.8399 val -0.7992 mae 0.2510 (8s)
+SAGATx                   seed 0 ep  5 train -0.7941 val -0.7577 mae 0.2448 (68s)
+STGCN                    seed 0 ep 16 train -0.8451 val -0.7995 mae 0.2464 (8s)
+STGCN                    seed 0 ep 17 train -0.8524 val -0.8025 mae 0.2484 (8s)
+STGCN                    seed 0 ep 18 train -0.8526 val -0.7931 mae 0.2457 (8s)
+SAGATx w/o cross-slice   seed 0 ep  8 train -0.8138 val -0.8095 mae 0.2452 (45s)
+STGCN                    seed 0 ep 19 train -0.8602 val -0.8031 mae 0.2479 (8s)
+STGCN                    seed 0 ep 20 train -0.8628 val -0.8111 mae 0.2478 (8s)
+SAGATx w/o graph         seed 0 ep  6 train -0.8073 val -0.8013 mae 0.2453 (63s)
+STGCN                    seed 0 ep 21 train -0.8669 val -0.8167 mae 0.2471 (8s)
+STGCN                    seed 0 ep 22 train -0.8690 val -0.8145 mae 0.2466 (8s)
+STGCN                    seed 0 ep 23 train -0.8725 val -0.8140 mae 0.2474 (8s)
+STGCN                    seed 0 ep 24 train -0.8726 val -0.8142 mae 0.2469 (8s)
+SAGATx                   seed 0 ep  6 train -0.8048 val -0.8006 mae 0.2454 (68s)
+SAGATx w/o cross-slice   seed 0 ep  9 train -0.8152 val -0.8127 mae 0.2444 (45s)
+STGCN                    seed 0 ep 25 train -0.8751 val -0.8184 mae 0.2471 (8s)
+STGCN                    seed 0 ep 26 train -0.8764 val -0.8149 mae 0.2469 (8s)
+STGCN                    seed 0 ep 27 train -0.8781 val -0.8161 mae 0.2472 (8s)
+STGCN                    seed 0 ep 28 train -0.8800 val -0.8184 mae 0.2468 (9s)
+SAGATx w/o graph         seed 0 ep  7 train -0.8133 val -0.8055 mae 0.2441 (63s)
+STGCN                    seed 0 ep 29 train -0.8796 val -0.8183 mae 0.2468 (8s)
+SAGATx w/o cross-slice   seed 0 ep 10 train -0.8235 val -0.8165 mae 0.2442 (45s)
+STGCN                    seed 0 ep 30 train -0.8801 val -0.8180 mae 0.2468 (8s)
+[done] STGCN seed 0 (251s)
+SAGATx                   seed 0 ep  7 train -0.8137 val -0.8015 mae 0.2442 (62s)
+SAGATx w/o cross-slice   seed 0 ep 11 train -0.8245 val -0.8167 mae 0.2445 (35s)
+SAGATx w/o graph         seed 0 ep  8 train -0.8207 val -0.8110 mae 0.2448 (51s)
+Graph WaveNet            seed 0 ep  1 train -0.1752 val -0.5208 mae 0.2689 (46s)
+SAGATx                   seed 0 ep  8 train -0.8215 val -0.8127 mae 0.2444 (54s)
+SAGATx w/o cross-slice   seed 0 ep 12 train -0.8272 val -0.8178 mae 0.2442 (37s)
+[done] SAGATx w/o cross-slice seed 0 (511s)
+SAGATx w/o graph         seed 0 ep  9 train -0.8218 val -0.8165 mae 0.2441 (51s)
+Graph WaveNet            seed 0 ep  2 train -0.6645 val -0.6726 mae 0.2596 (46s)
+DCRNN                    seed 0 ep  1 train 0.0057 val -0.2542 mae 0.2797 (34s)
+SAGATx                   seed 0 ep  9 train -0.8233 val -0.8174 mae 0.2438 (58s)
+SAGATx w/o graph         seed 0 ep 10 train -0.8285 val -0.8171 mae 0.2438 (50s)
+Graph WaveNet            seed 0 ep  3 train -0.7093 val -0.6919 mae 0.2538 (42s)
+DCRNN                    seed 0 ep  2 train -0.3820 val -0.3710 mae 0.2803 (49s)
+SAGATx                   seed 0 ep 10 train -0.8316 val -0.8182 mae 0.2440 (45s)
+Graph WaveNet            seed 0 ep  4 train -0.7319 val -0.7316 mae 0.2531 (38s)
+SAGATx w/o graph         seed 0 ep 11 train -0.8301 val -0.8183 mae 0.2442 (42s)
+SAGATx                   seed 0 ep 11 train -0.8334 val -0.8183 mae 0.2443 (45s)
+DCRNN                    seed 0 ep  3 train -0.5819 val -0.6387 mae 0.2676 (50s)
+Graph WaveNet            seed 0 ep  5 train -0.7588 val -0.7418 mae 0.2493 (38s)
+SAGATx w/o graph         seed 0 ep 12 train -0.8328 val -0.8191 mae 0.2441 (42s)
+[done] SAGATx w/o graph seed 0 (663s)
+Graph WaveNet            seed 0 ep  6 train -0.7869 val -0.7674 mae 0.2515 (36s)
+SAGATx                   seed 0 ep 12 train -0.8356 val -0.8199 mae 0.2441 (43s)
+DCRNN                    seed 0 ep  4 train -0.7002 val -0.6933 mae 0.2617 (47s)
+[done] SAGATx seed 0 (700s)
+SAGATx                   seed 1 ep  1 train -0.1549 val -0.5471 mae 0.2497 (43s)
+Graph WaveNet            seed 0 ep  7 train -0.8034 val -0.7480 mae 0.2492 (36s)
+DCRNN                    seed 0 ep  5 train -0.7335 val -0.7062 mae 0.2574 (47s)
+SAGATx w/o graph         seed 1 ep  1 train -0.1529 val -0.5318 mae 0.2498 (42s)
+SAGATx                   seed 1 ep  2 train -0.6954 val -0.7464 mae 0.2458 (45s)
+Graph WaveNet            seed 0 ep  8 train -0.8155 val -0.7667 mae 0.2492 (38s)
+SAGATx w/o graph         seed 1 ep  2 train -0.6893 val -0.7449 mae 0.2469 (41s)
+DCRNN                    seed 0 ep  6 train -0.7545 val -0.7312 mae 0.2549 (50s)
+Graph WaveNet            seed 0 ep  9 train -0.8237 val -0.7802 mae 0.2466 (38s)
+SAGATx                   seed 1 ep  3 train -0.7721 val -0.7723 mae 0.2447 (45s)
+SAGATx w/o graph         seed 1 ep  3 train -0.7711 val -0.7897 mae 0.2444 (41s)
+Graph WaveNet            seed 0 ep 10 train -0.8358 val -0.8139 mae 0.2457 (38s)
+DCRNN                    seed 0 ep  7 train -0.7685 val -0.7496 mae 0.2486 (51s)
+SAGATx                   seed 1 ep  4 train -0.7844 val -0.7949 mae 0.2437 (45s)
+SAGATx w/o graph         seed 1 ep  4 train -0.7865 val -0.7927 mae 0.2448 (42s)
+Graph WaveNet            seed 0 ep 11 train -0.8432 val -0.8100 mae 0.2486 (38s)
+SAGATx                   seed 1 ep  5 train -0.8031 val -0.7852 mae 0.2445 (45s)
+DCRNN                    seed 0 ep  8 train -0.7790 val -0.7597 mae 0.2484 (49s)
+SAGATx w/o graph         seed 1 ep  5 train -0.8021 val -0.7934 mae 0.2439 (42s)
+Graph WaveNet            seed 0 ep 12 train -0.8548 val -0.7846 mae 0.2480 (38s)
+SAGATx                   seed 1 ep  6 train -0.8060 val -0.7816 mae 0.2448 (45s)
+DCRNN                    seed 0 ep  9 train -0.7851 val -0.7641 mae 0.2470 (49s)
+Graph WaveNet            seed 0 ep 13 train -0.8605 val -0.7974 mae 0.2478 (38s)
+SAGATx w/o graph         seed 1 ep  6 train -0.8041 val -0.7894 mae 0.2442 (42s)
+SAGATx                   seed 1 ep  7 train -0.8159 val -0.8088 mae 0.2446 (45s)
+Graph WaveNet            seed 0 ep 14 train -0.8666 val -0.8067 mae 0.2455 (38s)
+DCRNN                    seed 0 ep 10 train -0.7952 val -0.7699 mae 0.2469 (49s)
+SAGATx w/o graph         seed 1 ep  7 train -0.8126 val -0.8161 mae 0.2440 (42s)
+SAGATx                   seed 1 ep  8 train -0.8244 val -0.8165 mae 0.2440 (45s)
+Graph WaveNet            seed 0 ep 15 train -0.8735 val -0.8144 mae 0.2461 (38s)
+SAGATx w/o graph         seed 1 ep  8 train -0.8205 val -0.8172 mae 0.2436 (41s)
+DCRNN                    seed 0 ep 11 train -0.7995 val -0.7698 mae 0.2470 (49s)
+Graph WaveNet            seed 0 ep 16 train -0.8807 val -0.8139 mae 0.2463 (38s)
+SAGATx                   seed 1 ep  9 train -0.8274 val -0.8123 mae 0.2444 (45s)
+SAGATx w/o graph         seed 1 ep  9 train -0.8229 val -0.8136 mae 0.2442 (42s)
+DCRNN                    seed 0 ep 12 train -0.8059 val -0.7719 mae 0.2480 (50s)
+Graph WaveNet            seed 0 ep 17 train -0.8867 val -0.8172 mae 0.2458 (38s)
+SAGATx                   seed 1 ep 10 train -0.8318 val -0.8196 mae 0.2440 (45s)
+SAGATx w/o graph         seed 1 ep 10 train -0.8272 val -0.8209 mae 0.2437 (42s)
+DCRNN                    seed 0 ep 13 train -0.8093 val -0.7854 mae 0.2473 (49s)
+Graph WaveNet            seed 0 ep 18 train -0.8904 val -0.8235 mae 0.2460 (38s)
+SAGATx                   seed 1 ep 11 train -0.8375 val -0.8195 mae 0.2444 (45s)
+SAGATx w/o graph         seed 1 ep 11 train -0.8324 val -0.8213 mae 0.2439 (42s)
+Graph WaveNet            seed 0 ep 19 train -0.8981 val -0.8205 mae 0.2456 (38s)
+DCRNN                    seed 0 ep 14 train -0.8135 val -0.7796 mae 0.2457 (50s)
+SAGATx w/o graph         seed 1 ep 12 train -0.8316 val -0.8218 mae 0.2439 (42s)
+SAGATx                   seed 1 ep 12 train -0.8375 val -0.8203 mae 0.2444 (45s)
+Graph WaveNet            seed 0 ep 20 train -0.9019 val -0.8264 mae 0.2448 (36s)
+[done] SAGATx w/o graph seed 1 (511s)
+[done] SAGATx seed 1 (550s)
+GRU                      seed 1 ep  1 train 0.0460 val -0.2460 mae 0.2721 (5s)
+DCRNN                    seed 0 ep 15 train -0.8184 val -0.7803 mae 0.2483 (40s)
+GRU                      seed 1 ep  2 train -0.5323 val -0.5593 mae 0.2680 (6s)
+GRU                      seed 1 ep  3 train -0.6496 val -0.6660 mae 0.2569 (5s)
+SAGATx w/o cross-slice   seed 1 ep  1 train -0.1537 val -0.5357 mae 0.2517 (24s)
+GRU                      seed 1 ep  4 train -0.6973 val -0.6822 mae 0.2502 (5s)
+Graph WaveNet            seed 0 ep 21 train -0.9055 val -0.8169 mae 0.2450 (29s)
+GRU                      seed 1 ep  5 train -0.7279 val -0.7222 mae 0.2500 (5s)
+GRU                      seed 1 ep  6 train -0.7443 val -0.7388 mae 0.2492 (5s)
+GRU                      seed 1 ep  7 train -0.7536 val -0.7457 mae 0.2488 (5s)
+GRU                      seed 1 ep  8 train -0.7591 val -0.7504 mae 0.2481 (5s)
+SAGATx w/o cross-slice   seed 1 ep  2 train -0.6908 val -0.7260 mae 0.2479 (24s)
+DCRNN                    seed 0 ep 16 train -0.8240 val -0.7932 mae 0.2462 (37s)
+GRU                      seed 1 ep  9 train -0.7634 val -0.7552 mae 0.2475 (6s)
+GRU                      seed 1 ep 10 train -0.7687 val -0.7542 mae 0.2484 (5s)
+Graph WaveNet            seed 0 ep 22 train -0.9087 val -0.8221 mae 0.2446 (30s)
+GRU                      seed 1 ep 11 train -0.7732 val -0.7603 mae 0.2479 (5s)
+GRU                      seed 1 ep 12 train -0.7755 val -0.7559 mae 0.2479 (5s)
+SAGATx w/o cross-slice   seed 1 ep  3 train -0.7634 val -0.7965 mae 0.2439 (24s)
+GRU                      seed 1 ep 13 train -0.7806 val -0.7653 mae 0.2482 (5s)
+GRU                      seed 1 ep 14 train -0.7818 val -0.7714 mae 0.2467 (5s)
+GRU                      seed 1 ep 15 train -0.7846 val -0.7687 mae 0.2464 (5s)
+DCRNN                    seed 0 ep 17 train -0.8279 val -0.7859 mae 0.2470 (38s)
+GRU                      seed 1 ep 16 train -0.7889 val -0.7670 mae 0.2472 (5s)
+Graph WaveNet            seed 0 ep 23 train -0.9141 val -0.8259 mae 0.2449 (31s)
+GRU                      seed 1 ep 17 train -0.7901 val -0.7720 mae 0.2464 (5s)
+GRU                      seed 1 ep 18 train -0.7926 val -0.7721 mae 0.2472 (5s)
+SAGATx w/o cross-slice   seed 1 ep  4 train -0.7792 val -0.7882 mae 0.2450 (29s)
+GRU                      seed 1 ep 19 train -0.7945 val -0.7749 mae 0.2466 (5s)
+GRU                      seed 1 ep 20 train -0.7968 val -0.7741 mae 0.2466 (5s)
+GRU                      seed 1 ep 21 train -0.7982 val -0.7786 mae 0.2469 (5s)
+DCRNN                    seed 0 ep 18 train -0.8300 val -0.7810 mae 0.2463 (29s)
+GRU                      seed 1 ep 22 train -0.8004 val -0.7770 mae 0.2458 (5s)
+GRU                      seed 1 ep 23 train -0.8014 val -0.7816 mae 0.2466 (5s)
+GRU                      seed 1 ep 24 train -0.8028 val -0.7809 mae 0.2467 (5s)
+Graph WaveNet            seed 0 ep 24 train -0.9146 val -0.8247 mae 0.2448 (42s)
+GRU                      seed 1 ep 25 train -0.8021 val -0.7813 mae 0.2461 (5s)
+GRU                      seed 1 ep 26 train -0.8037 val -0.7826 mae 0.2458 (5s)
+SAGATx w/o cross-slice   seed 1 ep  5 train -0.7930 val -0.7863 mae 0.2448 (38s)
+GRU                      seed 1 ep 27 train -0.8030 val -0.7818 mae 0.2461 (5s)
+DCRNN                    seed 0 ep 19 train -0.8341 val -0.7922 mae 0.2465 (29s)
+GRU                      seed 1 ep 28 train -0.8055 val -0.7826 mae 0.2461 (5s)
+GRU                      seed 1 ep 29 train -0.8060 val -0.7826 mae 0.2462 (5s)
+GRU                      seed 1 ep 30 train -0.8043 val -0.7827 mae 0.2462 (5s)
+[done] GRU seed 1 (158s)
+STGCN                    seed 1 ep  1 train -0.1614 val -0.5759 mae 0.2707 (7s)
+Graph WaveNet            seed 0 ep 25 train -0.9169 val -0.8251 mae 0.2455 (41s)
+DCRNN                    seed 0 ep 20 train -0.8369 val -0.7974 mae 0.2461 (29s)
+STGCN                    seed 1 ep  2 train -0.6677 val -0.6761 mae 0.2668 (7s)
+SAGATx w/o cross-slice   seed 1 ep  6 train -0.7972 val -0.7920 mae 0.2445 (38s)
+STGCN                    seed 1 ep  3 train -0.7153 val -0.6974 mae 0.2640 (6s)
+[done] Graph WaveNet seed 0 (961s)
+STGCN                    seed 1 ep  4 train -0.7279 val -0.7355 mae 0.2578 (5s)
+[done] SAGATx w/o cross-slice seed 1 (188s)
+STGCN                    seed 1 ep  5 train -0.7449 val -0.7487 mae 0.2545 (6s)
+DCRNN                    seed 0 ep 21 train -0.8397 val -0.7969 mae 0.2455 (26s)
+STGCN                    seed 1 ep  6 train -0.7575 val -0.7616 mae 0.2544 (7s)
+STGCN                    seed 1 ep  7 train -0.7721 val -0.7777 mae 0.2536 (7s)
+STGCN                    seed 1 ep  8 train -0.7826 val -0.7663 mae 0.2519 (7s)
+DCRNN                    seed 1 ep  1 train 0.0074 val -0.2599 mae 0.2792 (27s)
+STGCN                    seed 1 ep  9 train -0.7924 val -0.7823 mae 0.2539 (7s)
+Graph WaveNet            seed 1 ep  1 train -0.1769 val -0.5393 mae 0.2664 (40s)
+DCRNN                    seed 0 ep 22 train -0.8415 val -0.7990 mae 0.2461 (27s)
+STGCN                    seed 1 ep 10 train -0.8036 val -0.7642 mae 0.2517 (7s)
+STGCN                    seed 1 ep 11 train -0.8109 val -0.7967 mae 0.2502 (7s)
+STGCN                    seed 1 ep 12 train -0.8221 val -0.7923 mae 0.2502 (7s)
+DCRNN                    seed 1 ep  2 train -0.3793 val -0.3089 mae 0.2793 (27s)
+STGCN                    seed 1 ep 13 train -0.8285 val -0.7775 mae 0.2502 (7s)
+STGCN                    seed 1 ep 14 train -0.8336 val -0.8043 mae 0.2488 (7s)
+DCRNN                    seed 0 ep 23 train -0.8449 val -0.7979 mae 0.2468 (27s)
+STGCN                    seed 1 ep 15 train -0.8400 val -0.8076 mae 0.2487 (7s)
+Graph WaveNet            seed 1 ep  2 train -0.6496 val -0.6588 mae 0.2624 (41s)
+STGCN                    seed 1 ep 16 train -0.8448 val -0.7891 mae 0.2495 (7s)
+DCRNN                    seed 1 ep  3 train -0.5611 val -0.6150 mae 0.2665 (27s)
+STGCN                    seed 1 ep 17 train -0.8492 val -0.8094 mae 0.2478 (7s)
+STGCN                    seed 1 ep 18 train -0.8542 val -0.8142 mae 0.2475 (7s)
+DCRNN                    seed 0 ep 24 train -0.8455 val -0.8003 mae 0.2469 (27s)
+STGCN                    seed 1 ep 19 train -0.8570 val -0.7977 mae 0.2478 (7s)
+STGCN                    seed 1 ep 20 train -0.8621 val -0.8102 mae 0.2488 (7s)
+DCRNN                    seed 1 ep  4 train -0.6935 val -0.6922 mae 0.2637 (27s)
+STGCN                    seed 1 ep 21 train -0.8651 val -0.8110 mae 0.2492 (7s)
+Graph WaveNet            seed 1 ep  3 train -0.7006 val -0.7159 mae 0.2542 (40s)
+STGCN                    seed 1 ep 22 train -0.8686 val -0.8119 mae 0.2484 (7s)
+DCRNN                    seed 0 ep 25 train -0.8469 val -0.8009 mae 0.2465 (27s)
+STGCN                    seed 1 ep 23 train -0.8711 val -0.8170 mae 0.2476 (7s)
+STGCN                    seed 1 ep 24 train -0.8748 val -0.8169 mae 0.2483 (7s)
+DCRNN                    seed 1 ep  5 train -0.7323 val -0.7180 mae 0.2560 (27s)
+STGCN                    seed 1 ep 25 train -0.8740 val -0.8173 mae 0.2476 (7s)
+STGCN                    seed 1 ep 26 train -0.8769 val -0.8154 mae 0.2473 (7s)
+DCRNN                    seed 0 ep 26 train -0.8491 val -0.8012 mae 0.2461 (27s)
+STGCN                    seed 1 ep 27 train -0.8764 val -0.8152 mae 0.2474 (7s)
+Graph WaveNet            seed 1 ep  4 train -0.7217 val -0.7222 mae 0.2519 (41s)
+STGCN                    seed 1 ep 28 train -0.8797 val -0.8173 mae 0.2471 (7s)
+DCRNN                    seed 1 ep  6 train -0.7508 val -0.7175 mae 0.2519 (27s)
+STGCN                    seed 1 ep 29 train -0.8804 val -0.8178 mae 0.2472 (7s)
+STGCN                    seed 1 ep 30 train -0.8793 val -0.8181 mae 0.2472 (7s)
+DCRNN                    seed 0 ep 27 train -0.8500 val -0.8011 mae 0.2463 (27s)
+[done] STGCN seed 1 (204s)
+DCRNN                    seed 1 ep  7 train -0.7670 val -0.7501 mae 0.2491 (26s)
+Graph WaveNet            seed 1 ep  5 train -0.7522 val -0.7412 mae 0.2500 (40s)
+DCRNN                    seed 0 ep 28 train -0.8524 val -0.8015 mae 0.2462 (27s)
+DCRNN                    seed 1 ep  8 train -0.7813 val -0.7613 mae 0.2472 (29s)
+DCRNN                    seed 0 ep 29 train -0.8514 val -0.8014 mae 0.2462 (28s)
+SAGATx                   seed 2 ep  1 train -0.1537 val -0.5299 mae 0.2504 (58s)
+Graph WaveNet            seed 1 ep  6 train -0.7702 val -0.7468 mae 0.2539 (43s)
+DCRNN                    seed 1 ep  9 train -0.7894 val -0.7679 mae 0.2473 (29s)
+DCRNN                    seed 0 ep 30 train -0.8515 val -0.8015 mae 0.2462 (28s)
+[done] DCRNN seed 0 (1155s)
+DCRNN                    seed 1 ep 10 train -0.7940 val -0.7592 mae 0.2484 (30s)
+Graph WaveNet            seed 1 ep  7 train -0.7968 val -0.7806 mae 0.2480 (44s)
+SAGATx                   seed 2 ep  2 train -0.6817 val -0.7230 mae 0.2489 (60s)
+DCRNN                    seed 1 ep 11 train -0.8002 val -0.7775 mae 0.2474 (34s)
+SAGATx w/o graph         seed 2 ep  1 train -0.1545 val -0.5417 mae 0.2488 (59s)
+Graph WaveNet            seed 1 ep  8 train -0.8169 val -0.7936 mae 0.2488 (46s)
+DCRNN                    seed 1 ep 12 train -0.8050 val -0.7709 mae 0.2479 (33s)
+SAGATx                   seed 2 ep  3 train -0.7627 val -0.7815 mae 0.2440 (64s)
+Graph WaveNet            seed 1 ep  9 train -0.8225 val -0.8003 mae 0.2473 (47s)
+DCRNN                    seed 1 ep 13 train -0.8101 val -0.7835 mae 0.2465 (34s)
+SAGATx w/o graph         seed 2 ep  2 train -0.6888 val -0.7617 mae 0.2456 (59s)
+DCRNN                    seed 1 ep 14 train -0.8133 val -0.7841 mae 0.2468 (35s)
+SAGATx                   seed 2 ep  4 train -0.7882 val -0.7850 mae 0.2460 (62s)
+Graph WaveNet            seed 1 ep 10 train -0.8330 val -0.8065 mae 0.2464 (46s)
+SAGATx w/o graph         seed 2 ep  3 train -0.7713 val -0.7804 mae 0.2440 (57s)
+DCRNN                    seed 1 ep 15 train -0.8181 val -0.7858 mae 0.2463 (33s)
+Graph WaveNet            seed 1 ep 11 train -0.8447 val -0.7971 mae 0.2466 (47s)
+DCRNN                    seed 1 ep 16 train -0.8245 val -0.7817 mae 0.2462 (33s)
+SAGATx                   seed 2 ep  5 train -0.8008 val -0.7715 mae 0.2450 (64s)
+SAGATx w/o graph         seed 2 ep  4 train -0.7918 val -0.7914 mae 0.2450 (59s)
+DCRNN                    seed 1 ep 17 train -0.8288 val -0.7948 mae 0.2462 (33s)
+Graph WaveNet            seed 1 ep 12 train -0.8493 val -0.7805 mae 0.2494 (47s)
+DCRNN                    seed 1 ep 18 train -0.8319 val -0.7924 mae 0.2460 (34s)
+SAGATx                   seed 2 ep  6 train -0.8109 val -0.8018 mae 0.2443 (64s)
+SAGATx w/o graph         seed 2 ep  5 train -0.8026 val -0.7787 mae 0.2447 (58s)
+Graph WaveNet            seed 1 ep 13 train -0.8583 val -0.8154 mae 0.2461 (46s)
+DCRNN                    seed 1 ep 19 train -0.8347 val -0.7929 mae 0.2466 (35s)
+Graph WaveNet            seed 1 ep 14 train -0.8639 val -0.8179 mae 0.2448 (47s)
+SAGATx                   seed 2 ep  7 train -0.8211 val -0.8067 mae 0.2436 (63s)
+DCRNN                    seed 1 ep 20 train -0.8392 val -0.7939 mae 0.2466 (34s)
+SAGATx w/o graph         seed 2 ep  6 train -0.8120 val -0.8013 mae 0.2440 (59s)
+DCRNN                    seed 1 ep 21 train -0.8418 val -0.7913 mae 0.2477 (33s)
+Graph WaveNet            seed 1 ep 15 train -0.8738 val -0.8194 mae 0.2460 (47s)
+SAGATx                   seed 2 ep  8 train -0.8247 val -0.8183 mae 0.2441 (63s)
+SAGATx w/o graph         seed 2 ep  7 train -0.8172 val -0.8071 mae 0.2438 (58s)
+DCRNN                    seed 1 ep 22 train -0.8434 val -0.7972 mae 0.2456 (32s)
+Graph WaveNet            seed 1 ep 16 train -0.8829 val -0.8108 mae 0.2449 (46s)
+DCRNN                    seed 1 ep 23 train -0.8458 val -0.8020 mae 0.2460 (32s)
+SAGATx w/o graph         seed 2 ep  8 train -0.8213 val -0.8154 mae 0.2442 (58s)
+SAGATx                   seed 2 ep  9 train -0.8298 val -0.8229 mae 0.2443 (63s)
+DCRNN                    seed 1 ep 24 train -0.8483 val -0.8010 mae 0.2463 (32s)
+Graph WaveNet            seed 1 ep 17 train -0.8858 val -0.8195 mae 0.2455 (46s)
+DCRNN                    seed 1 ep 25 train -0.8485 val -0.8012 mae 0.2457 (35s)
+SAGATx w/o graph         seed 2 ep  9 train -0.8241 val -0.8178 mae 0.2437 (57s)
+Graph WaveNet            seed 1 ep 18 train -0.8928 val -0.8252 mae 0.2454 (46s)
+SAGATx                   seed 2 ep 10 train -0.8341 val -0.8205 mae 0.2439 (62s)
+DCRNN                    seed 1 ep 26 train -0.8502 val -0.8022 mae 0.2456 (32s)
+Graph WaveNet            seed 1 ep 19 train -0.8966 val -0.8198 mae 0.2462 (46s)
+DCRNN                    seed 1 ep 27 train -0.8498 val -0.8007 mae 0.2461 (33s)
+SAGATx w/o graph         seed 2 ep 10 train -0.8292 val -0.8124 mae 0.2441 (58s)
+SAGATx                   seed 2 ep 11 train -0.8383 val -0.8221 mae 0.2441 (63s)
+DCRNN                    seed 1 ep 28 train -0.8527 val -0.8021 mae 0.2458 (33s)
+Graph WaveNet            seed 1 ep 20 train -0.9037 val -0.8164 mae 0.2450 (46s)
+SAGATx w/o graph         seed 2 ep 11 train -0.8331 val -0.8180 mae 0.2439 (58s)
+DCRNN                    seed 1 ep 29 train -0.8532 val -0.8016 mae 0.2459 (32s)
+SAGATx                   seed 2 ep 12 train -0.8408 val -0.8227 mae 0.2439 (63s)
+Graph WaveNet            seed 1 ep 21 train -0.9091 val -0.8199 mae 0.2463 (46s)
+DCRNN                    seed 1 ep 30 train -0.8516 val -0.8018 mae 0.2459 (32s)
+[done] SAGATx seed 2 (769s)
+[done] DCRNN seed 1 (952s)
+GRU                      seed 2 ep  1 train 0.0333 val -0.2864 mae 0.2783 (5s)
+GRU                      seed 2 ep  2 train -0.5322 val -0.5680 mae 0.2661 (5s)
+SAGATx w/o graph         seed 2 ep 12 train -0.8361 val -0.8190 mae 0.2439 (57s)
+GRU                      seed 2 ep  3 train -0.6501 val -0.6527 mae 0.2575 (5s)
+GRU                      seed 2 ep  4 train -0.6891 val -0.6963 mae 0.2537 (5s)
+Graph WaveNet            seed 1 ep 22 train -0.9127 val -0.8223 mae 0.2447 (45s)
+GRU                      seed 2 ep  5 train -0.7231 val -0.7241 mae 0.2495 (5s)
+[done] SAGATx w/o graph seed 2 (714s)
+GRU                      seed 2 ep  6 train -0.7494 val -0.7316 mae 0.2501 (4s)
+SAGATx w/o cross-slice   seed 2 ep  1 train -0.1554 val -0.5438 mae 0.2495 (39s)
+GRU                      seed 2 ep  7 train -0.7542 val -0.7491 mae 0.2474 (5s)
+STGCN                    seed 2 ep  1 train -0.1468 val -0.5196 mae 0.2738 (7s)
+GRU                      seed 2 ep  8 train -0.7633 val -0.7558 mae 0.2472 (5s)
+STGCN                    seed 2 ep  2 train -0.6551 val -0.6691 mae 0.2689 (7s)
+GRU                      seed 2 ep  9 train -0.7661 val -0.7553 mae 0.2485 (5s)
+GRU                      seed 2 ep 10 train -0.7692 val -0.7633 mae 0.2474 (5s)
+STGCN                    seed 2 ep  3 train -0.7051 val -0.6990 mae 0.2650 (7s)
+GRU                      seed 2 ep 11 train -0.7750 val -0.7548 mae 0.2469 (5s)
+STGCN                    seed 2 ep  4 train -0.7181 val -0.6980 mae 0.2626 (7s)
+GRU                      seed 2 ep 12 train -0.7787 val -0.7557 mae 0.2465 (5s)
+STGCN                    seed 2 ep  5 train -0.7400 val -0.7141 mae 0.2625 (7s)
+GRU                      seed 2 ep 13 train -0.7798 val -0.7646 mae 0.2471 (5s)
+Graph WaveNet            seed 1 ep 23 train -0.9144 val -0.8230 mae 0.2447 (42s)
+GRU                      seed 2 ep 14 train -0.7826 val -0.7655 mae 0.2462 (5s)
+STGCN                    seed 2 ep  6 train -0.7600 val -0.7254 mae 0.2544 (7s)
+SAGATx w/o cross-slice   seed 2 ep  2 train -0.6844 val -0.7610 mae 0.2466 (40s)
+GRU                      seed 2 ep 15 train -0.7864 val -0.7659 mae 0.2469 (4s)
+[done] Graph WaveNet seed 1 (1032s)
+STGCN                    seed 2 ep  7 train -0.7728 val -0.7389 mae 0.2550 (6s)
+GRU                      seed 2 ep 16 train -0.7873 val -0.7727 mae 0.2465 (4s)
+GRU                      seed 2 ep 17 train -0.7878 val -0.7716 mae 0.2463 (5s)
+STGCN                    seed 2 ep  8 train -0.7873 val -0.7759 mae 0.2508 (7s)
+GRU                      seed 2 ep 18 train -0.7893 val -0.7747 mae 0.2465 (5s)
+STGCN                    seed 2 ep  9 train -0.7962 val -0.7752 mae 0.2506 (7s)
+GRU                      seed 2 ep 19 train -0.7945 val -0.7742 mae 0.2466 (5s)
+STGCN                    seed 2 ep 10 train -0.8012 val -0.7875 mae 0.2500 (7s)
+GRU                      seed 2 ep 20 train -0.7945 val -0.7741 mae 0.2473 (5s)
+GRU                      seed 2 ep 21 train -0.7964 val -0.7748 mae 0.2466 (5s)
+STGCN                    seed 2 ep 11 train -0.8168 val -0.7895 mae 0.2497 (7s)
+GRU                      seed 2 ep 22 train -0.7988 val -0.7780 mae 0.2462 (5s)
+SAGATx w/o cross-slice   seed 2 ep  3 train -0.7664 val -0.7764 mae 0.2446 (38s)
+STGCN                    seed 2 ep 12 train -0.8270 val -0.7803 mae 0.2522 (7s)
+GRU                      seed 2 ep 23 train -0.7995 val -0.7754 mae 0.2466 (5s)
+STGCN                    seed 2 ep 13 train -0.8323 val -0.7794 mae 0.2498 (7s)
+GRU                      seed 2 ep 24 train -0.7996 val -0.7787 mae 0.2464 (5s)
+Graph WaveNet            seed 2 ep  1 train -0.1621 val -0.5939 mae 0.2689 (43s)
+GRU                      seed 2 ep 25 train -0.7999 val -0.7797 mae 0.2463 (5s)
+STGCN                    seed 2 ep 14 train -0.8348 val -0.7894 mae 0.2498 (7s)
+GRU                      seed 2 ep 26 train -0.8012 val -0.7791 mae 0.2467 (5s)
+STGCN                    seed 2 ep 15 train -0.8424 val -0.7900 mae 0.2508 (7s)
+GRU                      seed 2 ep 27 train -0.8035 val -0.7807 mae 0.2465 (5s)
+GRU                      seed 2 ep 28 train -0.8023 val -0.7803 mae 0.2465 (5s)
+STGCN                    seed 2 ep 16 train -0.8478 val -0.8069 mae 0.2495 (7s)
+GRU                      seed 2 ep 29 train -0.8025 val -0.7804 mae 0.2465 (5s)
+STGCN                    seed 2 ep 17 train -0.8537 val -0.8146 mae 0.2484 (7s)
+GRU                      seed 2 ep 30 train -0.8027 val -0.7804 mae 0.2465 (5s)
+SAGATx w/o cross-slice   seed 2 ep  4 train -0.7857 val -0.7890 mae 0.2453 (40s)
+STGCN                    seed 2 ep 18 train -0.8544 val -0.8100 mae 0.2479 (6s)
+[done] GRU seed 2 (154s)
+STGCN                    seed 2 ep 19 train -0.8617 val -0.8077 mae 0.2483 (7s)
+Graph WaveNet            seed 2 ep  2 train -0.6523 val -0.6256 mae 0.2637 (43s)
+STGCN                    seed 2 ep 20 train -0.8648 val -0.8131 mae 0.2485 (7s)
+STGCN                    seed 2 ep 21 train -0.8687 val -0.8174 mae 0.2478 (7s)
+STGCN                    seed 2 ep 22 train -0.8731 val -0.8142 mae 0.2489 (7s)
+DCRNN                    seed 2 ep  1 train 0.0080 val -0.2563 mae 0.2793 (30s)
+STGCN                    seed 2 ep 23 train -0.8758 val -0.8160 mae 0.2474 (7s)
+SAGATx w/o cross-slice   seed 2 ep  5 train -0.7977 val -0.7825 mae 0.2454 (39s)
+STGCN                    seed 2 ep 24 train -0.8766 val -0.8074 mae 0.2474 (7s)
+STGCN                    seed 2 ep 25 train -0.8773 val -0.8160 mae 0.2472 (7s)
+Graph WaveNet            seed 2 ep  3 train -0.7045 val -0.6907 mae 0.2550 (44s)
+STGCN                    seed 2 ep 26 train -0.8802 val -0.8129 mae 0.2473 (7s)
+DCRNN                    seed 2 ep  2 train -0.3799 val -0.3744 mae 0.2816 (29s)
+[done] STGCN seed 2 (187s)
+SAGATx w/o cross-slice   seed 2 ep  6 train -0.8060 val -0.8030 mae 0.2454 (36s)
+DCRNN                    seed 2 ep  3 train -0.5734 val -0.6274 mae 0.2658 (23s)
+Graph WaveNet            seed 2 ep  4 train -0.7281 val -0.7041 mae 0.2543 (35s)
+SAGATx w/o cross-slice   seed 2 ep  7 train -0.8121 val -0.8024 mae 0.2439 (30s)
+DCRNN                    seed 2 ep  4 train -0.6880 val -0.6771 mae 0.2635 (23s)
+Graph WaveNet            seed 2 ep  5 train -0.7599 val -0.7542 mae 0.2512 (33s)
+DCRNN                    seed 2 ep  5 train -0.7273 val -0.7159 mae 0.2563 (23s)
+SAGATx w/o cross-slice   seed 2 ep  8 train -0.8162 val -0.8133 mae 0.2442 (30s)
+DCRNN                    seed 2 ep  6 train -0.7542 val -0.7282 mae 0.2525 (23s)
+Graph WaveNet            seed 2 ep  6 train -0.7792 val -0.7509 mae 0.2497 (33s)
+SAGATx w/o cross-slice   seed 2 ep  9 train -0.8209 val -0.8146 mae 0.2440 (30s)
+DCRNN                    seed 2 ep  7 train -0.7687 val -0.7472 mae 0.2495 (23s)
+Graph WaveNet            seed 2 ep  7 train -0.8014 val -0.7485 mae 0.2517 (33s)
+SAGATx w/o cross-slice   seed 2 ep 10 train -0.8246 val -0.8133 mae 0.2446 (30s)
+DCRNN                    seed 2 ep  8 train -0.7812 val -0.7645 mae 0.2478 (23s)
+DCRNN                    seed 2 ep  9 train -0.7882 val -0.7403 mae 0.2541 (23s)
+Graph WaveNet            seed 2 ep  8 train -0.8188 val -0.7953 mae 0.2475 (33s)
+SAGATx w/o cross-slice   seed 2 ep 11 train -0.8286 val -0.8152 mae 0.2444 (30s)
+DCRNN                    seed 2 ep 10 train -0.7944 val -0.7760 mae 0.2457 (23s)
+SAGATx w/o cross-slice   seed 2 ep 12 train -0.8309 val -0.8161 mae 0.2444 (30s)
+Graph WaveNet            seed 2 ep  9 train -0.8234 val -0.7897 mae 0.2495 (33s)
+DCRNN                    seed 2 ep 11 train -0.8008 val -0.7691 mae 0.2457 (22s)
+[done] SAGATx w/o cross-slice seed 2 (424s)
+DCRNN                    seed 2 ep 12 train -0.8064 val -0.7768 mae 0.2477 (14s)
+Graph WaveNet            seed 2 ep 10 train -0.8349 val -0.8051 mae 0.2471 (23s)
+DCRNN                    seed 2 ep 13 train -0.8110 val -0.7850 mae 0.2457 (14s)
+Graph WaveNet            seed 2 ep 11 train -0.8378 val -0.7809 mae 0.2471 (21s)
+DCRNN                    seed 2 ep 14 train -0.8151 val -0.7828 mae 0.2447 (14s)
+DCRNN                    seed 2 ep 15 train -0.8198 val -0.7909 mae 0.2455 (14s)
+Graph WaveNet            seed 2 ep 12 train -0.8526 val -0.7831 mae 0.2488 (21s)
+DCRNN                    seed 2 ep 16 train -0.8229 val -0.7880 mae 0.2468 (14s)
+Graph WaveNet            seed 2 ep 13 train -0.8608 val -0.7988 mae 0.2466 (20s)
+DCRNN                    seed 2 ep 17 train -0.8257 val -0.7880 mae 0.2463 (14s)
+Graph WaveNet            seed 2 ep 14 train -0.8666 val -0.8083 mae 0.2453 (21s)
+DCRNN                    seed 2 ep 18 train -0.8276 val -0.7939 mae 0.2456 (14s)
+DCRNN                    seed 2 ep 19 train -0.8326 val -0.7895 mae 0.2470 (14s)
+Graph WaveNet            seed 2 ep 15 train -0.8741 val -0.8235 mae 0.2448 (21s)
+DCRNN                    seed 2 ep 20 train -0.8345 val -0.7947 mae 0.2457 (14s)
+Graph WaveNet            seed 2 ep 16 train -0.8824 val -0.8148 mae 0.2456 (21s)
+DCRNN                    seed 2 ep 21 train -0.8375 val -0.7993 mae 0.2465 (14s)
+DCRNN                    seed 2 ep 22 train -0.8403 val -0.7977 mae 0.2469 (14s)
+Graph WaveNet            seed 2 ep 17 train -0.8880 val -0.8153 mae 0.2449 (21s)
+DCRNN                    seed 2 ep 23 train -0.8426 val -0.7973 mae 0.2459 (14s)
+Graph WaveNet            seed 2 ep 18 train -0.8904 val -0.8223 mae 0.2453 (21s)
+DCRNN                    seed 2 ep 24 train -0.8429 val -0.7924 mae 0.2449 (14s)
+DCRNN                    seed 2 ep 25 train -0.8430 val -0.7973 mae 0.2462 (14s)
+Graph WaveNet            seed 2 ep 19 train -0.8956 val -0.8147 mae 0.2457 (21s)
+DCRNN                    seed 2 ep 26 train -0.8461 val -0.7968 mae 0.2463 (14s)
+[done] DCRNN seed 2 (477s)
+Graph WaveNet            seed 2 ep 20 train -0.9016 val -0.8155 mae 0.2452 (16s)
+[done] Graph WaveNet seed 2 (560s)
+Cost-aware quantile forecaster: 30 epochs, validation pinball 0.0191
+All forecasters trained in 50.1 min
+=== forecasters done
+Tuned rule (Persistence): k = [0.5, 3.25, 1.0], u = [0.85, 1.0, 0.85], meta = 0
+Tuned rule (SAGATx): k = [1.5, 1.0, 1.75], u = [1.0, 0.8, 1.0], meta = 5
+HMARL + SAGATx:   seed 3 update  20: cost saved vs rule -0.3331
+HMARL + SAGATx:   seed 2 update  20: cost saved vs rule -0.3393
+HMARL + SAGATx:   seed 4 update  20: cost saved vs rule -0.3360
+HMARL + SAGATx:   seed 0 update  20: cost saved vs rule -0.3507
+HMARL + Persistence:   seed 2 update  20: cost saved vs rule -0.2470
+HMARL + SAGATx:   seed 1 update  20: cost saved vs rule -0.3341
+HMARL + Persistence:   seed 1 update  20: cost saved vs rule -0.2390
+HMARL + Persistence:   seed 0 update  20: cost saved vs rule -0.2479
+HMARL + SAGATx:   seed 3 update  40: cost saved vs rule +0.0215
+HMARL + SAGATx:   seed 2 update  40: cost saved vs rule +0.0325
+HMARL + SAGATx:   seed 4 update  40: cost saved vs rule +0.0166
+HMARL + SAGATx:   seed 0 update  40: cost saved vs rule +0.0325
+HMARL + SAGATx:   seed 1 update  40: cost saved vs rule +0.0377
+HMARL + Persistence:   seed 2 update  40: cost saved vs rule +0.0032
+HMARL + Persistence:   seed 0 update  40: cost saved vs rule -0.0053
+HMARL + Persistence:   seed 1 update  40: cost saved vs rule -0.0055
+HMARL + SAGATx:   seed 3 update  60: cost saved vs rule +0.0261
+HMARL + SAGATx:   seed 2 update  60: cost saved vs rule +0.0090
+HMARL + SAGATx:   seed 4 update  60: cost saved vs rule +0.0150
+HMARL + SAGATx:   seed 1 update  60: cost saved vs rule +0.0317
+HMARL + SAGATx:   seed 0 update  60: cost saved vs rule +0.0359
+HMARL + Persistence:   seed 2 update  60: cost saved vs rule +0.0163
+HMARL + Persistence:   seed 1 update  60: cost saved vs rule +0.0111
+HMARL + Persistence:   seed 0 update  60: cost saved vs rule +0.0096
+HMARL + SAGATx:   seed 3 update  80: cost saved vs rule +0.0235
+HMARL + SAGATx:   seed 2 update  80: cost saved vs rule +0.0207
+HMARL + SAGATx:   seed 4 update  80: cost saved vs rule +0.0105
+HMARL + SAGATx:   seed 1 update  80: cost saved vs rule +0.0350
+HMARL + SAGATx:   seed 0 update  80: cost saved vs rule +0.0340
+HMARL + Persistence:   seed 2 update  80: cost saved vs rule +0.0083
+HMARL + Persistence:   seed 1 update  80: cost saved vs rule +0.0067
+HMARL + Persistence:   seed 0 update  80: cost saved vs rule +0.0129
+HMARL + SAGATx:   seed 3 update 100: cost saved vs rule +0.0246
+HMARL + SAGATx:   seed 2 update 100: cost saved vs rule +0.0170
+HMARL + SAGATx:   seed 4 update 100: cost saved vs rule +0.0214
+HMARL + SAGATx:   seed 0 update 100: cost saved vs rule +0.0374
+HMARL + SAGATx:   seed 1 update 100: cost saved vs rule +0.0350
+HMARL + Persistence:   seed 2 update 100: cost saved vs rule +0.0167
+HMARL + Persistence:   seed 1 update 100: cost saved vs rule +0.0128
+HMARL + Persistence:   seed 0 update 100: cost saved vs rule +0.0166
+HMARL + SAGATx:   seed 3 update 120: cost saved vs rule +0.0215
+HMARL + SAGATx:   seed 2 update 120: cost saved vs rule +0.0161
+HMARL + SAGATx:   seed 4 update 120: cost saved vs rule +0.0209
+HMARL + SAGATx:   seed 0 update 120: cost saved vs rule +0.0317
+HMARL + SAGATx:   seed 1 update 120: cost saved vs rule +0.0345
+HMARL + Persistence:   seed 1 update 120: cost saved vs rule +0.0154
+HMARL + Persistence:   seed 2 update 120: cost saved vs rule +0.0141
+HMARL + Persistence:   seed 0 update 120: cost saved vs rule +0.0105
+HMARL + SAGATx:   seed 3 update 140: cost saved vs rule +0.0250
+HMARL + SAGATx:   seed 2 update 140: cost saved vs rule +0.0172
+HMARL + SAGATx:   seed 4 update 140: cost saved vs rule +0.0292
+HMARL + SAGATx:   seed 0 update 140: cost saved vs rule +0.0351
+HMARL + SAGATx:   seed 1 update 140: cost saved vs rule +0.0352
+HMARL + Persistence:   seed 2 update 140: cost saved vs rule +0.0156
+HMARL + Persistence:   seed 0 update 140: cost saved vs rule +0.0141
+HMARL + Persistence:   seed 1 update 140: cost saved vs rule +0.0207
+HMARL + SAGATx:   seed 3 update 160: cost saved vs rule +0.0256
+HMARL + SAGATx:   seed 2 update 160: cost saved vs rule +0.0219
+HMARL + SAGATx:   seed 4 update 160: cost saved vs rule +0.0277
+HMARL + SAGATx:   seed 0 update 160: cost saved vs rule +0.0353
+HMARL + SAGATx:   seed 1 update 160: cost saved vs rule +0.0366
+HMARL + Persistence:   seed 2 update 160: cost saved vs rule +0.0159
+HMARL + Persistence:   seed 0 update 160: cost saved vs rule +0.0037
+HMARL + Persistence:   seed 1 update 160: cost saved vs rule +0.0194
+HMARL + SAGATx:   seed 3 update 180: cost saved vs rule +0.0283
+HMARL + SAGATx:   seed 2 update 180: cost saved vs rule +0.0222
+HMARL + SAGATx:   seed 4 update 180: cost saved vs rule +0.0297
+HMARL + SAGATx:   seed 0 update 180: cost saved vs rule +0.0351
+HMARL + SAGATx:   seed 1 update 180: cost saved vs rule +0.0380
+HMARL + Persistence:   seed 2 update 180: cost saved vs rule +0.0194
+HMARL + Persistence:   seed 0 update 180: cost saved vs rule -0.0049
+HMARL + Persistence:   seed 1 update 180: cost saved vs rule +0.0246
+HMARL + SAGATx:   seed 3 update 200: cost saved vs rule +0.0315
+HMARL + SAGATx:   seed 2 update 200: cost saved vs rule +0.0236
+HMARL + SAGATx:   seed 4 update 200: cost saved vs rule +0.0287
+HMARL + SAGATx:   seed 0 update 200: cost saved vs rule +0.0344
+HMARL + SAGATx:   seed 1 update 200: cost saved vs rule +0.0360
+HMARL + Persistence:   seed 2 update 200: cost saved vs rule +0.0206
+HMARL + Persistence:   seed 0 update 200: cost saved vs rule -0.0001
+HMARL + Persistence:   seed 1 update 200: cost saved vs rule +0.0207
+HMARL + SAGATx:   seed 3 update 220: cost saved vs rule +0.0310
+HMARL + SAGATx:   seed 2 update 220: cost saved vs rule +0.0267
+HMARL + SAGATx:   seed 4 update 220: cost saved vs rule +0.0333
+HMARL + SAGATx:   seed 0 update 220: cost saved vs rule +0.0361
+HMARL + SAGATx:   seed 1 update 220: cost saved vs rule +0.0367
+HMARL + Persistence:   seed 2 update 220: cost saved vs rule +0.0209
+HMARL + Persistence:   seed 0 update 220: cost saved vs rule -0.0062
+HMARL + Persistence:   seed 1 update 220: cost saved vs rule +0.0233
+HMARL + SAGATx:   seed 3 update 240: cost saved vs rule +0.0314
+HMARL + SAGATx:   seed 2 update 240: cost saved vs rule +0.0275
+HMARL + SAGATx:   seed 4 update 240: cost saved vs rule +0.0317
+HMARL + SAGATx:   seed 0 update 240: cost saved vs rule +0.0349
+[done] HMARL + SAGATx seed 3 (279s)
+HMARL + SAGATx:   seed 1 update 240: cost saved vs rule +0.0360
+[done] HMARL + SAGATx seed 2 (280s)
+[done] HMARL + SAGATx seed 4 (283s)
+[done] HMARL + SAGATx seed 0 (289s)
+HMARL + Persistence:   seed 2 update 240: cost saved vs rule +0.0198
+[done] HMARL + SAGATx seed 1 (291s)
+HMARL + Persistence:   seed 0 update 240: cost saved vs rule -0.0023
+HMARL + Persistence:   seed 1 update 240: cost saved vs rule +0.0202
+[done] HMARL + Persistence seed 2 (301s)
+[done] HMARL + Persistence seed 0 (302s)
+[done] HMARL + Persistence seed 1 (304s)
+Flat RL + SAGATx:   seed 0 update  20: cost saved vs rule -0.3404
+HMARL + Persistence:   seed 3 update  20: cost saved vs rule -0.2468
+HMARL + Persistence:   seed 4 update  20: cost saved vs rule -0.2518
+Flat RL + SAGATx:   seed 1 update  20: cost saved vs rule -0.3405
+Flat RL + SAGATx:   seed 2 update  20: cost saved vs rule -0.3433
+Flat RL + SAGATx:   seed 3 update  20: cost saved vs rule -0.3495
+Flat RL + SAGATx:   seed 0 update  40: cost saved vs rule -0.0033
+Flat RL + SAGATx:   seed 4 update  20: cost saved vs rule -0.3391
+Flat RL + SAGATx:   seed 1 update  40: cost saved vs rule -0.0016
+Flat RL + SAGATx:   seed 2 update  40: cost saved vs rule -0.0091
+HMARL + Persistence:   seed 3 update  40: cost saved vs rule -0.0072
+HMARL + Persistence:   seed 4 update  40: cost saved vs rule -0.0008
+Flat RL + SAGATx:   seed 3 update  40: cost saved vs rule -0.0011
+Flat RL + SAGATx:   seed 0 update  60: cost saved vs rule -0.0019
+Flat RL + SAGATx:   seed 4 update  40: cost saved vs rule -0.0047
+Flat RL + SAGATx:   seed 1 update  60: cost saved vs rule -0.0006
+Flat RL + SAGATx:   seed 2 update  60: cost saved vs rule -0.0052
+HMARL + Persistence:   seed 3 update  60: cost saved vs rule +0.0080
+HMARL + Persistence:   seed 4 update  60: cost saved vs rule +0.0094
+Flat RL + SAGATx:   seed 3 update  60: cost saved vs rule -0.0003
+Flat RL + SAGATx:   seed 0 update  80: cost saved vs rule -0.0046
+Flat RL + SAGATx:   seed 4 update  60: cost saved vs rule -0.0020
+Flat RL + SAGATx:   seed 1 update  80: cost saved vs rule -0.0013
+Flat RL + SAGATx:   seed 2 update  80: cost saved vs rule -0.0047
+Flat RL + SAGATx:   seed 3 update  80: cost saved vs rule -0.0002
+HMARL + Persistence:   seed 3 update  80: cost saved vs rule +0.0040
+Flat RL + SAGATx:   seed 0 update 100: cost saved vs rule -0.0017
+HMARL + Persistence:   seed 4 update  80: cost saved vs rule +0.0073
+Flat RL + SAGATx:   seed 4 update  80: cost saved vs rule -0.0029
+Flat RL + SAGATx:   seed 2 update 100: cost saved vs rule -0.0040
+Flat RL + SAGATx:   seed 1 update 100: cost saved vs rule -0.0005
+Flat RL + SAGATx:   seed 3 update 100: cost saved vs rule -0.0003
+Flat RL + SAGATx:   seed 0 update 120: cost saved vs rule -0.0010
+Flat RL + SAGATx:   seed 4 update 100: cost saved vs rule -0.0007
+Flat RL + SAGATx:   seed 2 update 120: cost saved vs rule -0.0043
+Flat RL + SAGATx:   seed 1 update 120: cost saved vs rule -0.0002
+HMARL + Persistence:   seed 3 update 100: cost saved vs rule +0.0061
+HMARL + Persistence:   seed 4 update 100: cost saved vs rule +0.0112
+Flat RL + SAGATx:   seed 3 update 120: cost saved vs rule -0.0007
+Flat RL + SAGATx:   seed 0 update 140: cost saved vs rule -0.0022
+Flat RL + SAGATx:   seed 4 update 120: cost saved vs rule -0.0013
+Flat RL + SAGATx:   seed 2 update 140: cost saved vs rule -0.0048
+Flat RL + SAGATx:   seed 1 update 140: cost saved vs rule -0.0005
+HMARL + Persistence:   seed 3 update 120: cost saved vs rule +0.0049
+HMARL + Persistence:   seed 4 update 120: cost saved vs rule +0.0125
+Flat RL + SAGATx:   seed 3 update 140: cost saved vs rule -0.0002
+Flat RL + SAGATx:   seed 0 update 160: cost saved vs rule -0.0023
+Flat RL + SAGATx:   seed 4 update 140: cost saved vs rule -0.0009
+Flat RL + SAGATx:   seed 1 update 160: cost saved vs rule -0.0007
+Flat RL + SAGATx:   seed 2 update 160: cost saved vs rule -0.0041
+Flat RL + SAGATx:   seed 3 update 160: cost saved vs rule -0.0004
+Flat RL + SAGATx:   seed 0 update 180: cost saved vs rule -0.0008
+HMARL + Persistence:   seed 3 update 140: cost saved vs rule +0.0118
+HMARL + Persistence:   seed 4 update 140: cost saved vs rule +0.0209
+Flat RL + SAGATx:   seed 4 update 160: cost saved vs rule -0.0004
+Flat RL + SAGATx:   seed 1 update 180: cost saved vs rule -0.0001
+Flat RL + SAGATx:   seed 2 update 180: cost saved vs rule -0.0034
+Flat RL + SAGATx:   seed 3 update 180: cost saved vs rule -0.0003
+Flat RL + SAGATx:   seed 0 update 200: cost saved vs rule -0.0007
+Flat RL + SAGATx:   seed 4 update 180: cost saved vs rule -0.0008
+Flat RL + SAGATx:   seed 1 update 200: cost saved vs rule -0.0003
+Flat RL + SAGATx:   seed 2 update 200: cost saved vs rule -0.0036
+HMARL + Persistence:   seed 3 update 160: cost saved vs rule +0.0005
+HMARL + Persistence:   seed 4 update 160: cost saved vs rule +0.0222
+Flat RL + SAGATx:   seed 3 update 200: cost saved vs rule -0.0002
+Flat RL + SAGATx:   seed 0 update 220: cost saved vs rule -0.0008
+Flat RL + SAGATx:   seed 4 update 200: cost saved vs rule -0.0005
+Flat RL + SAGATx:   seed 1 update 220: cost saved vs rule -0.0002
+Flat RL + SAGATx:   seed 2 update 220: cost saved vs rule -0.0037
+HMARL + Persistence:   seed 3 update 180: cost saved vs rule -0.0001
+HMARL + Persistence:   seed 4 update 180: cost saved vs rule +0.0264
+Flat RL + SAGATx:   seed 3 update 220: cost saved vs rule -0.0009
+Flat RL + SAGATx:   seed 0 update 240: cost saved vs rule -0.0017
+Flat RL + SAGATx:   seed 4 update 220: cost saved vs rule -0.0008
+Flat RL + SAGATx:   seed 1 update 240: cost saved vs rule -0.0002
+Flat RL + SAGATx:   seed 2 update 240: cost saved vs rule -0.0042
+[done] Flat RL + SAGATx seed 0 (207s)
+[done] Flat RL + SAGATx seed 1 (205s)
+[done] Flat RL + SAGATx seed 2 (204s)
+Flat RL + SAGATx:   seed 3 update 240: cost saved vs rule -0.0008
+HMARL + Persistence:   seed 3 update 200: cost saved vs rule -0.0055
+HMARL + Persistence:   seed 4 update 200: cost saved vs rule +0.0239
+Flat RL + SAGATx:   seed 4 update 240: cost saved vs rule -0.0006
+[done] Flat RL + SAGATx seed 3 (201s)
+[done] Flat RL + SAGATx seed 4 (203s)
+HMARL + Persistence:   seed 3 update 220: cost saved vs rule -0.0011
+HMARL + Persistence:   seed 4 update 220: cost saved vs rule +0.0296
+HMARL + Persistence:   seed 3 update 240: cost saved vs rule -0.0033
+HMARL + Persistence:   seed 4 update 240: cost saved vs rule +0.0251
+[done] HMARL + Persistence seed 3 (261s)
+[done] HMARL + Persistence seed 4 (261s)
+All agents trained in 11.1 min
+=== hmarl done
+  tuned and tested: Oracle, delay 1
+  tuned and tested: SAGATx, delay 1
+  tuned and tested: Linear AR, delay 1
+  tuned and tested: Climatology, delay 1
+  tuned and tested: Persistence, delay 1
+  tuned and tested: Linear AR, delay 2
+  tuned and tested: Climatology, delay 2
+  tuned and tested: Persistence, delay 2
+  tuned and tested: Cost-aware, delay 2
+  tuned and tested: STGCN, delay 2
+  tuned and tested: Oracle, delay 2
+  tuned and tested: Graph WaveNet, delay 2
+  tuned and tested: DCRNN, delay 2
+  tuned and tested: SAGATx, delay 2
+  tuned and tested: Climatology, delay 3
+  tuned and tested: Persistence, delay 3
+  tuned and tested: Linear AR, delay 3
+  tuned and tested: Oracle, delay 3
+  tuned and tested: SAGATx, delay 3
+  tuned and tested: Climatology, delay 4
+  tuned and tested: Linear AR, delay 4
+  tuned and tested: Oracle, delay 4
+  tuned and tested: Persistence, delay 4
+  tuned and tested: SAGATx, delay 4
+
+forecast
+| Model | MAE eMBB | MAE URLLC | MAE mMTC | MAE all | MAE in surges | 90% interval covers |
+|:--|--:|--:|--:|--:|--:|--:|
+| Persistence | 0.288 | 0.254 | 0.415 | 0.3195 | 1.256 | – |
+| Seasonal naive (1 week) | 0.473 | 0.383 | 0.543 | 0.4663 | 1.784 | – |
+| Climatology | 0.549 | 0.363 | 0.468 | 0.4600 | 1.989 | – |
+| Linear AR | 0.313 | 0.220 | 0.362 | 0.2983 | 1.412 | – |
+| Linear AR + neighbours | 0.297 | 0.213 | 0.361 | 0.2903 | 1.427 | – |
+| GRU | 0.296 | 0.208 | 0.368 | 0.2908 ± 0.0020 | 1.755 | 92% |
+| SAGATx | 0.265 | 0.189 | 0.340 | 0.2649 ± 0.0004 | 1.520 | 92% |
+| SAGATx w/o graph | 0.271 | 0.192 | 0.341 | 0.2681 ± 0.0007 | 1.514 | 92% |
+| SAGATx w/o cross-slice | 0.267 | 0.195 | 0.343 | 0.2688 ± 0.0012 | 1.497 | 92% |
+| STGCN | 0.310 | 0.216 | 0.374 | 0.3002 ± 0.0022 | 1.863 | 88% |
+| Graph WaveNet | 0.272 | 0.189 | 0.360 | 0.2737 ± 0.0022 | 1.672 | 90% |
+| DCRNN | 0.273 | 0.193 | 0.372 | 0.2796 ± 0.0020 | 1.838 | 90% |
+
+orchestration
+| Strategy | Cost | vs reactive (95% CI) | SLA viol. eMBB / URLLC / mMTC | Traffic lost | Cores | Servers on |
+|:--|--:|--:|--:|--:|--:|--:|
+| Reactive rule (persistence) | 1.122 | baseline | 6.5% / 4.8% / 2.8% | 0.115% | 71.8 | 4.14 |
+| Scheduled rule (climatology) | 1.216 | +4.1% (-2.7, +13.6) | 1.2% / 6.3% / 4.9% | 0.425% | 78.0 | 4.50 |
+| Proactive rule (linear AR) | 1.089 | -4.0% (-7.4, +0.3) | 1.4% / 7.2% / 5.2% | 0.174% | 62.2 | 5.17 |
+| Cost-aware rule (quantile) | 1.034 | -8.8% (-12.8, -4.5) | 1.3% / 5.2% / 10.0% | 0.285% | 64.2 | 3.89 |
+| Proactive rule (STGCN) | 1.085 | -5.9% (-11.4, +1.1) | 1.9% / 5.8% / 10.0% | 0.469% | 65.0 | 4.00 |
+| Proactive rule (Graph WaveNet) | 1.091 | -4.1% (-7.8, +0.3) | 2.3% / 6.4% / 7.6% | 0.320% | 60.8 | 5.15 |
+| Proactive rule (DCRNN) | 1.078 | -6.5% (-11.0, -1.1) | 1.3% / 6.4% / 11.5% | 0.464% | 63.1 | 3.89 |
+| Proactive rule (SAGATx) | 1.060 | -6.2% (-9.0, -3.5) | 2.6% / 5.7% / 3.0% | 0.141% | 62.5 | 5.16 |
+| Oracle rule (true future) | 0.888 | -20.0% (-25.2, -14.7) | 2.7% / 4.3% / 2.2% | 0.043% | 57.9 | 3.56 |
+| HMARL + SAGATx | 1.010 ± 0.003 | -10.6% (-14.0, -7.5) | 2.4% / 6.1% / 3.2% | 0.139% | 62.8 | 4.00 |
+| HMARL + Persistence | 1.093 ± 0.007 | -2.6% (-4.0, -1.3) | 5.7% / 4.6% / 4.3% | 0.130% | 69.5 | 4.07 |
+| Flat RL + SAGATx | 1.057 ± 0.001 | -6.5% (-9.4, -3.7) | 2.9% / 5.5% / 3.0% | 0.142% | 62.5 | 5.12 |
+
+delay
+| Provisioning delay | Reactive | Scheduled | Linear AR | SAGATx | Oracle |
+|:--|--:|--:|--:|--:|--:|
+| 1 bin | 1.011 | 1.211 | 1.077 | 0.976 | 0.873 |
+| 2 bins | 1.122 | 1.216 | 1.089 | 1.060 | 0.888 |
+| 3 bins | 1.186 | 1.224 | 1.050 | 1.077 | 0.903 |
+| 4 bins | 1.309 | 1.234 | 1.064 | 1.053 | 0.923 |
+
+periods
+| Strategy | Before holidays (19 Dec–23 Dec): vs reactive | Holidays (24 Dec–01 Jan): vs reactive |
+|:--|--:|--:|
+| Reactive rule (persistence) | baseline | baseline |
+| Scheduled rule (climatology) | -3.6% (-9.2, +1.4) | +11.1% (+0.2, +25.6) |
+| Proactive rule (linear AR) | -5.2% (-9.1, -2.4) | -2.8% (-8.5, +4.7) |
+| Cost-aware rule (quantile) | -9.6% (-15.4, -5.7) | -8.2% (-13.9, -0.5) |
+| Proactive rule (STGCN) | -9.7% (-16.1, -5.9) | -2.5% (-11.4, +8.8) |
+| Proactive rule (Graph WaveNet) | -4.0% (-8.3, -1.3) | -4.1% (-9.5, +4.0) |
+| Proactive rule (DCRNN) | -9.1% (-14.4, -5.9) | -4.1% (-11.5, +5.3) |
+| Proactive rule (SAGATx) | -5.1% (-10.1, -1.9) | -7.1% (-10.3, -3.0) |
+| Oracle rule (true future) | -14.3% (-24.5, -7.7) | -25.1% (-26.1, -24.2) |
+| HMARL + SAGATx | -9.1% (-16.5, -4.7) | -11.9% (-14.9, -8.6) |
+| HMARL + Persistence | -2.2% (-4.8, -0.1) | -2.9% (-4.4, -1.5) |
+| Flat RL + SAGATx | -5.2% (-10.3, -2.0) | -7.7% (-10.7, -3.6) |
+
+Evaluation took 6.5 min
+=== evaluate done
+  Default: Cost-aware
+  URLLC violation weight 0.5 (default 2): Cost-aware
+  Default: Oracle
+  Default: SAGATx
+  Default: Linear AR
+  URLLC violation weight 0.5 (default 2): Linear AR
+  URLLC violation weight 0.5 (default 2): Persistence
+  Default: Persistence
+  URLLC violation weight 0.5 (default 2): Oracle
+  URLLC violation weight 0.5 (default 2): SAGATx
+  URLLC violation weight 1 (default 2): Cost-aware
+  URLLC violation weight 1 (default 2): Persistence
+  URLLC violation weight 1 (default 2): Oracle
+  URLLC violation weight 1 (default 2): Linear AR
+  URLLC violation weight 1 (default 2): SAGATx
+  URLLC violation weight 4 (default 2): Persistence
+  URLLC violation weight 4 (default 2): Cost-aware
+  URLLC violation weight 4 (default 2): Linear AR
+  URLLC violation weight 8 (default 2): Cost-aware
+  URLLC violation weight 4 (default 2): SAGATx
+  URLLC violation weight 4 (default 2): Oracle
+  URLLC violation weight 8 (default 2): Linear AR
+  URLLC violation weight 8 (default 2): Persistence
+  URLLC violation weight 8 (default 2): Oracle
+  URLLC violation weight 8 (default 2): SAGATx
+  Lost-traffic weight 2.5 (default 5): Cost-aware
+  Lost-traffic weight 2.5 (default 5): Linear AR
+  Lost-traffic weight 2.5 (default 5): Persistence
+  Lost-traffic weight 2.5 (default 5): SAGATx
+  Lost-traffic weight 2.5 (default 5): Oracle
+  Lost-traffic weight 10 (default 5): Cost-aware
+  Lost-traffic weight 10 (default 5): Linear AR
+  Lost-traffic weight 10 (default 5): Persistence
+  Lost-traffic weight 10 (default 5): SAGATx
+  Lost-traffic weight 10 (default 5): Oracle
+  Core price 0.005 (default 0.01): Cost-aware
+  Core price 0.005 (default 0.01): Linear AR
+  Core price 0.005 (default 0.01): Persistence
+  Core price 0.005 (default 0.01): Oracle
+  Core price 0.005 (default 0.01): SAGATx
+  Core price 0.02 (default 0.01): Cost-aware
+  Core price 0.02 (default 0.01): Persistence
+  Core price 0.02 (default 0.01): Linear AR
+  Core price 0.02 (default 0.01): SAGATx
+  Core price 0.02 (default 0.01): Oracle
+  Server price 0.025 (default 0.05): Cost-aware
+  Server price 0.025 (default 0.05): Persistence
+  Server price 0.025 (default 0.05): Linear AR
+  Server price 0.025 (default 0.05): Oracle
+  Server price 0.025 (default 0.05): SAGATx
+  Server price 0.1 (default 0.05): Cost-aware
+  Server price 0.1 (default 0.05): Linear AR
+  Server price 0.1 (default 0.05): Persistence
+  Server price 0.1 (default 0.05): SAGATx
+  Server price 0.1 (default 0.05): Oracle
+  URLLC SLA on p99 latency <= 10 ms (default: mean <= 5 ms): Cost-aware
+  URLLC SLA on p99 latency <= 10 ms (default: mean <= 5 ms): Persistence
+  URLLC SLA on p99 latency <= 10 ms (default: mean <= 5 ms): Linear AR
+  URLLC SLA on p99 latency <= 10 ms (default: mean <= 5 ms): SAGATx
+  URLLC SLA on p99 latency <= 10 ms (default: mean <= 5 ms): Oracle
+
+| Setting | Linear AR vs reactive | Cost-aware vs reactive | SAGATx vs reactive | Oracle vs reactive | SAGATx vs linear AR |
+|:--|--:|--:|--:|--:|--:|
+| Default | -4.0% (-7.4, +0.3) | -8.8% (-12.8, -4.6) | -6.2% (-9.0, -3.5) | -20.0% (-25.2, -14.6) | -2.3% (-4.7, -0.4) |
+| URLLC violation weight 0.5 (default 2) | -0.9% (-3.0, +1.8) | +1.9% (-0.9, +6.3) | +2.0% (-0.0, +4.5) | -6.6% (-7.7, -5.7) | +2.9% (+1.3, +5.0) |
+| URLLC violation weight 1 (default 2) | -5.9% (-8.8, -3.4) | -5.9% (-9.5, -2.5) | -1.9% (-4.1, +0.3) | -15.6% (-19.9, -11.2) | +4.3% (+2.6, +6.2) |
+| URLLC violation weight 4 (default 2) | -7.4% (-10.4, -4.8) | -21.5% (-29.4, -14.6) | -9.6% (-14.1, -5.6) | -28.6% (-36.9, -20.4) | -2.3% (-5.0, -0.1) |
+| URLLC violation weight 8 (default 2) | -6.7% (-11.0, -1.0) | -25.3% (-35.4, -15.7) | -8.7% (-16.0, -2.2) | -31.2% (-43.3, -19.3) | -2.1% (-10.7, +5.8) |
+| Lost-traffic weight 2.5 (default 5) | +1.2% (-1.9, +5.6) | -4.3% (-7.3, -0.4) | -1.0% (-3.4, +1.5) | -15.5% (-20.1, -11.2) | -2.2% (-4.6, -0.3) |
+| Lost-traffic weight 10 (default 5) | -3.9% (-7.6, +0.7) | -9.5% (-13.6, -4.9) | -6.5% (-9.7, -3.4) | -19.7% (-25.4, -13.8) | -2.7% (-5.3, -0.6) |
+| Core price 0.005 (default 0.01) | +4.9% (+1.6, +9.7) | -5.1% (-8.5, -0.3) | -6.6% (-9.4, -4.0) | -13.3% (-18.8, -8.6) | -11.0% (-14.5, -8.3) |
+| Core price 0.02 (default 0.01) | -2.1% (-4.7, +1.4) | -3.5% (-5.9, -0.4) | -4.1% (-5.6, -2.3) | -12.9% (-15.1, -10.6) | -2.0% (-4.3, -0.5) |
+| Server price 0.025 (default 0.05) | -6.4% (-10.7, -2.1) | -8.8% (-13.2, -4.0) | -8.2% (-12.3, -4.5) | -20.3% (-26.3, -14.5) | -2.0% (-4.3, -0.2) |
+| Server price 0.1 (default 0.05) | -8.5% (-12.1, -5.0) | -10.0% (-14.2, -5.7) | -2.3% (-5.3, +0.6) | -19.3% (-24.5, -14.1) | +6.8% (+4.2, +9.9) |
+| URLLC SLA on p99 latency <= 10 ms (default: mean <= 5 ms) | +1.1% (-2.4, +4.8) | -5.6% (-8.9, -3.1) | -4.3% (-7.4, -1.9) | -8.4% (-11.8, -5.6) | -5.3% (-8.6, -2.7) |
+
+Sensitivity took 12.8 min
+=== sensitivity done

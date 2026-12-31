@@ -1,0 +1,78 @@
+# Non-holiday test period for Trentino (added 18 Dec 2026): the same data, an earlier split.
+# fc_train 1-23 Nov | fc_val 24-28 Nov | ctl_train 29 Nov-5 Dec | test 6-19 Dec (14 days, ending before the
+# Christmas period; 7-8 Dec, Sant'Ambrogio and the Immaculate Conception, fell on a weekend).
+# Forecasters are trained on 23 days instead of 33. Use with SFC_CONFIG=config_trentino_nh.yaml
+# Real Telecom Italia Trentino data, 1 Nov 2013 to 1 Jan 2014 (62 days): the second real dataset.
+# Files: Harvard Dataverse doi:10.7910/DVN/QLCABU (a guestbook form must be filled in the browser).
+# Use it with:  $env:SFC_CONFIG = "config_trentino.yaml"   (PowerShell)
+# Only the data section and output folders differ from config.yaml.
+data:
+  raw_file: data/raw/trentino_traffic.npz
+  processed_file: data/processed/trentino_nh_dataset.npz
+  grid_rows: 10
+  grid_cols: 10
+  real_grid: [98, 117]      # Trentino squares: id = row * 117 + column + 1 (6,575 of them exist)
+  real_top_left: auto       # the busiest 10 x 10 block whose squares all exist (Trento city); printed by make_data
+  real_source: telecom-italia-trentino
+  num_days: 62          # used only by the synthetic generator
+  seed: 42
+  split: {fc_train: 23, fc_val: 5, ctl_train: 7, test: 14}   # days; 46 of the 62 are used
+
+paths:
+  checkpoints: checkpoints_trentino_nh
+  results: results_trentino_nh
+  update_readme: false  # tables go to results_trentino_nh/tables.md; README keeps the synthetic ones
+
+prediction:
+  input_window: 12      # 12 x 10 min = 2 h of history
+  output_window: 6      # 1 h ahead
+  d_model: 32
+  num_heads: 4
+  num_layers: 2
+  dropout: 0.1
+  learning_rate: 0.002
+  weight_decay: 0.0001
+  batch_size: 32
+  epochs: 12
+  patience: 3
+  baseline_epochs: 30   # GRU, STGCN, Graph WaveNet, DCRNN: SAGATx converges within 12, these need longer
+  baseline_patience: 5
+  seeds: [0, 1, 2]
+  device: auto          # auto (CUDA GPU if available, else CPU), cpu, or cuda. HMARL always runs on the CPU.
+
+orchestration:
+  servers_per_site: 6
+  cores_per_server: 20
+  provision_delay: 2    # bins between requesting a chain replica and it serving traffic
+  max_add_per_step: 4   # replicas one slice may add (or remove) per bin
+  hop_ms: 0.5           # delay when consecutive VNFs sit on different servers
+  slices:
+    eMBB:  {mean_replicas: 4.0, vnf_cores: [1, 3, 2], vnf_ms: [0.5, 1.0, 1.0], latency_ms: 25.0, sla_weight: 1.0}
+    URLLC: {mean_replicas: 3.0, vnf_cores: [1, 2, 2], vnf_ms: [0.2, 0.4, 0.4], latency_ms: 5.0,  sla_weight: 2.0}
+    mMTC:  {mean_replicas: 3.0, vnf_cores: [1, 1, 1], vnf_ms: [0.5, 1.0, 1.0], latency_ms: 50.0, sla_weight: 0.5}
+  cost:
+    loss: 5.0           # x sla_weight x fraction of traffic dropped
+    core: 0.01          # per allocated core per bin
+    server: 0.05        # per powered-on server per bin
+    start: 0.02         # per chain replica started
+  interference: 0.5     # extra VNF delay on a fully packed server (starts above 80% cores used)
+
+hmarl:
+  meta_interval: 6      # the site (meta) agent acts once an hour
+  worker_interval: 3    # slice agents act every 30 min and hold their choice
+  offsets: [-1, 0, 1, 2]   # worker action: replicas added to (or removed from) the tuned rule's target
+  num_envs: 256
+  rollout: 72
+  episode_rollouts: 8   # bins per episode = 8 x 72 (4 days)
+  updates: 250
+  epochs: 6
+  minibatches: 8
+  learning_rate: 0.002
+  gamma: 0.9
+  gae_lambda: 0.9
+  clip: 0.2
+  entropy: 0.001
+  hidden: 64
+  rule_bias: 1.0        # initial logit of "do what the rule does"; keeps early exploration mild
+  critic_warmup: 15     # updates that train only the critic
+  seeds: [0, 1, 2, 3, 4]

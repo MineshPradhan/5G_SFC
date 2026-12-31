@@ -1,0 +1,4 @@
+  [61/62] sms-call-internet-mi-2013-12-31.txt (299s)
+  [62/62] sms-call-internet-mi-2014-01-01.txt (300s)
+  2013-11-01 00:00 to 2014-01-01 23:50 Milan time, 62.0 days, 5.1% zero values
+[OK] full grid (8928, 10000, 3) -> C:\Users\Minesh\Downloads\5g_sfc_orchestration_milan\5g_sfc_orchestration\data\raw\milan_full.npz

@@ -1,0 +1,1 @@
+[OK] split edges (bins): [0, 4752, 5760, 6912, 8928] -> data/processed/trentino_dataset.npz

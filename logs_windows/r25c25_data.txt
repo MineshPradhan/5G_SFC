@@ -1,0 +1,1 @@
+[OK] telecom-italia-milan: (8928, 100, 3) (bins, cells, slices) -> C:\Users\Minesh\Downloads\5g_sfc_orchestration_milan\5g_sfc_orchestration\data\raw\windows\milan_r25c25.npz

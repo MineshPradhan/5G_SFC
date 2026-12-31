@@ -1,0 +1,75 @@
+# Real Telecom Italia Milan data, 1 Nov 2013 to 1 Jan 2014 (62 days, the whole release).
+# Use it with:  $env:SFC_CONFIG = "config_milan.yaml"   (PowerShell)
+# Only the data section and output folders differ from config.yaml.
+data:
+  raw_file: data/raw/milan_traffic.npz
+  processed_file: data/processed/milan_dataset.npz
+  grid_rows: 10
+  grid_cols: 10
+  real_top_left: [45, 45]   # grid row, column of the window's first square (central Milan)
+  num_days: 62          # used only by the synthetic generator
+  seed: 42
+  # 1 Nov 2013 is a Friday. Whole days, every period has at least one weekend:
+  # fc_train 1 Nov-3 Dec | fc_val 4-10 Dec | ctl_train 11-18 Dec | test 19 Dec-1 Jan
+  # The test period holds Christmas and New Year, which no earlier period contains.
+  split: {fc_train: 33, fc_val: 7, ctl_train: 8, test: 14}   # days
+  holidays_from: "2013-12-24"  # evaluate.py also scores the test days before and from this date
+
+paths:
+  checkpoints: checkpoints_milan
+  results: results_milan
+  update_readme: false  # tables go to results_milan/tables.md; README keeps the synthetic ones
+
+prediction:
+  input_window: 12      # 12 x 10 min = 2 h of history
+  output_window: 6      # 1 h ahead
+  d_model: 32
+  num_heads: 4
+  num_layers: 2
+  dropout: 0.1
+  learning_rate: 0.002
+  weight_decay: 0.0001
+  batch_size: 32
+  epochs: 12
+  patience: 3
+  baseline_epochs: 30   # GRU, STGCN, Graph WaveNet, DCRNN: SAGATx converges within 12, these need longer
+  baseline_patience: 5
+  seeds: [0, 1, 2]
+  device: auto          # auto (CUDA GPU if available, else CPU), cpu, or cuda. HMARL always runs on the CPU.
+
+orchestration:
+  servers_per_site: 6
+  cores_per_server: 20
+  provision_delay: 2    # bins between requesting a chain replica and it serving traffic
+  max_add_per_step: 4   # replicas one slice may add (or remove) per bin
+  hop_ms: 0.5           # delay when consecutive VNFs sit on different servers
+  slices:
+    eMBB:  {mean_replicas: 4.0, vnf_cores: [1, 3, 2], vnf_ms: [0.5, 1.0, 1.0], latency_ms: 25.0, sla_weight: 1.0}
+    URLLC: {mean_replicas: 3.0, vnf_cores: [1, 2, 2], vnf_ms: [0.2, 0.4, 0.4], latency_ms: 5.0,  sla_weight: 2.0}
+    mMTC:  {mean_replicas: 3.0, vnf_cores: [1, 1, 1], vnf_ms: [0.5, 1.0, 1.0], latency_ms: 50.0, sla_weight: 0.5}
+  cost:
+    loss: 5.0           # x sla_weight x fraction of traffic dropped
+    core: 0.01          # per allocated core per bin
+    server: 0.05        # per powered-on server per bin
+    start: 0.02         # per chain replica started
+  interference: 0.5     # extra VNF delay on a fully packed server (starts above 80% cores used)
+
+hmarl:
+  meta_interval: 6      # the site (meta) agent acts once an hour
+  worker_interval: 3    # slice agents act every 30 min and hold their choice
+  offsets: [-1, 0, 1, 2]   # worker action: replicas added to (or removed from) the tuned rule's target
+  num_envs: 256
+  rollout: 72
+  episode_rollouts: 8   # bins per episode = 8 x 72 (4 days)
+  updates: 250
+  epochs: 6
+  minibatches: 8
+  learning_rate: 0.002
+  gamma: 0.9
+  gae_lambda: 0.9
+  clip: 0.2
+  entropy: 0.001
+  hidden: 64
+  rule_bias: 1.0        # initial logit of "do what the rule does"; keeps early exploration mild
+  critic_warmup: 15     # updates that train only the critic
+  seeds: [0, 1, 2, 3, 4]

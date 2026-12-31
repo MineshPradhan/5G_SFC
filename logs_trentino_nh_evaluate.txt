@@ -1,0 +1,68 @@
+  tuned and tested: Oracle, delay 1
+  tuned and tested: SAGATx, delay 1
+  tuned and tested: Linear AR, delay 1
+  tuned and tested: Climatology, delay 1
+  tuned and tested: Persistence, delay 1
+  tuned and tested: HPA, delay 2
+  tuned and tested: Cost-aware, delay 2
+  tuned and tested: Persistence, delay 2
+  tuned and tested: Climatology, delay 2
+  tuned and tested: Linear AR, delay 2
+  tuned and tested: STGCN, delay 2
+  tuned and tested: Graph WaveNet, delay 2
+  tuned and tested: Oracle, delay 2
+  tuned and tested: DCRNN, delay 2
+  tuned and tested: SAGATx, delay 2
+  tuned and tested: Persistence, delay 3
+  tuned and tested: Climatology, delay 3
+  tuned and tested: Oracle, delay 3
+  tuned and tested: Linear AR, delay 3
+  tuned and tested: SAGATx, delay 3
+  tuned and tested: Climatology, delay 4
+  tuned and tested: Oracle, delay 4
+  tuned and tested: Persistence, delay 4
+  tuned and tested: Linear AR, delay 4
+  tuned and tested: SAGATx, delay 4
+
+forecast
+| Model | MAE eMBB | MAE URLLC | MAE mMTC | MAE all | MAE in surges | 90% interval covers |
+|:--|--:|--:|--:|--:|--:|--:|
+| Persistence | 0.329 | 0.308 | 0.402 | 0.3463 | 0.912 | – |
+| Seasonal naive (1 week) | 0.373 | 0.269 | 0.396 | 0.3460 | 1.141 | – |
+| Climatology | 0.310 | 0.259 | 0.316 | 0.2952 | 1.462 | – |
+| Linear AR | 0.249 | 0.201 | 0.289 | 0.2464 | 1.024 | – |
+| Linear AR + neighbours | 0.252 | 0.203 | 0.290 | 0.2483 | 1.051 | – |
+| GRU | 0.256 | 0.213 | 0.287 | 0.2522 ± 0.0002 | 1.184 | 92% |
+| SAGATx | 0.256 | 0.200 | 0.286 | 0.2476 ± 0.0004 | 1.097 | 92% |
+| SAGATx w/o graph | 0.255 | 0.201 | 0.286 | 0.2477 ± 0.0003 | 1.098 | 92% |
+| SAGATx w/o cross-slice | 0.255 | 0.200 | 0.287 | 0.2474 ± 0.0002 | 1.106 | 92% |
+| STGCN | 0.262 | 0.212 | 0.290 | 0.2548 ± 0.0008 | 1.214 | 92% |
+| Graph WaveNet | 0.259 | 0.209 | 0.289 | 0.2524 ± 0.0017 | 1.156 | 92% |
+| DCRNN | 0.260 | 0.209 | 0.288 | 0.2524 ± 0.0005 | 1.172 | 92% |
+
+orchestration
+| Strategy | Cost | vs reactive (95% CI) | SLA viol. eMBB / URLLC / mMTC | Traffic lost | Cores | Servers on |
+|:--|--:|--:|--:|--:|--:|--:|
+| Reactive rule (persistence) | 1.673 | baseline | 9.0% / 21.4% / 14.6% | 0.281% | 82.5 | 4.59 |
+| Threshold autoscaler (Kubernetes HPA) | 1.698 | +1.4% (-1.2, +3.6) | 13.6% / 19.6% / 21.3% | 0.444% | 79.5 | 4.58 |
+| Scheduled rule (climatology) | 1.674 | +0.4% (-4.8, +8.6) | 10.0% / 23.2% / 21.2% | 0.312% | 75.5 | 4.41 |
+| Proactive rule (linear AR) | 1.577 | -5.7% (-7.5, -4.2) | 9.5% / 19.1% / 19.7% | 0.300% | 75.4 | 4.40 |
+| Cost-aware rule (quantile) | 1.565 | -6.5% (-8.7, -4.7) | 9.7% / 18.7% / 16.5% | 0.237% | 76.6 | 4.45 |
+| Proactive rule (STGCN) | 1.576 | -6.0% (-8.1, -4.3) | 8.4% / 18.8% / 19.6% | 0.305% | 76.9 | 4.44 |
+| Proactive rule (Graph WaveNet) | 1.567 | -6.3% (-8.3, -4.8) | 8.4% / 19.5% / 17.0% | 0.237% | 76.4 | 4.43 |
+| Proactive rule (DCRNN) | 1.579 | -5.6% (-6.9, -4.4) | 9.8% / 20.0% / 16.4% | 0.231% | 75.3 | 4.46 |
+| Proactive rule (SAGATx) | 1.564 | -6.5% (-8.4, -5.0) | 10.3% / 18.9% / 17.4% | 0.248% | 75.3 | 4.42 |
+| Oracle rule (true future) | 1.522 | -9.4% (-13.3, -6.5) | 11.1% / 17.7% / 15.9% | 0.302% | 73.4 | 4.30 |
+| HMARL + SAGATx | 1.608 ± 0.004 | -4.0% (-6.7, -1.8) | 2.4% / 27.2% / 9.7% | 0.097% | 75.8 | 4.42 |
+| HMARL + Persistence | 1.642 ± 0.020 | -1.8% (-2.6, -1.1) | 6.5% / 22.9% / 11.0% | 0.139% | 81.7 | 4.59 |
+| Flat RL + SAGATx | 1.598 ± 0.011 | -4.6% (-7.0, -2.8) | 2.8% / 26.9% / 9.1% | 0.072% | 75.6 | 4.41 |
+
+delay
+| Provisioning delay | Reactive | Scheduled | Linear AR | SAGATx | Oracle |
+|:--|--:|--:|--:|--:|--:|
+| 1 bin | 1.589 | 1.660 | 1.560 | 1.564 | 1.494 |
+| 2 bins | 1.673 | 1.674 | 1.577 | 1.564 | 1.522 |
+| 3 bins | 1.729 | 1.683 | 1.582 | 1.572 | 1.537 |
+| 4 bins | 1.796 | 1.693 | 1.609 | 1.576 | 1.548 |
+
+Evaluation took 8.4 min

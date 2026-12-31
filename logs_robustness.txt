@@ -1,0 +1,23 @@
+started 16:22
+=== trentino evaluate (with HPA) done 16:34
+=== milan evaluate (with HPA) done 16:46
+=== synth evaluate (with HPA) done 17:16
+--- resumed 17:31 after fixing a JSON bug in tuning_periods.py
+=== trentino tuning periods done 17:47
+=== milan tuning periods done 18:02
+=== synth tuning periods done 18:43
+=== milan_nh forecasters done 19:18
+=== milan_nh hmarl done 19:30
+=== milan_nh evaluate done 19:38
+=== trentino_nh forecasters done 20:10
+=== trentino_nh hmarl done 20:22
+=== trentino_nh evaluate done 20:30
+=== window r25c25 done 20:35
+=== window r25c45 done 20:40
+=== window r25c65 done 20:45
+=== window r45c25 done 20:50
+=== window r45c65 done 20:54
+=== window r65c25 done 20:59
+=== window r65c45 done 21:04
+=== window r65c65 done 21:08
+=== windows aggregated 21:08
